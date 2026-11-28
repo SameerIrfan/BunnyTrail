@@ -1,0 +1,13 @@
+id: 10-32
+name: Banner Keep
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# # . a # . #
+# a # I D I #
+# . 1 1 # 3 C
+# 2 2 A # 3 #
+R . . H # . #
+# . . . # . #
+# # # # # # #

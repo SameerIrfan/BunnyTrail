@@ -1,0 +1,13 @@
+id: 1-9
+name: Woodpile
+tutorial: hint
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+# . . . . . #
+R . . 3 2 2 #
+# . . 3 4 . #
+# . 1 1 4 . #
+# . . . 4 . C
+# # # # # # #

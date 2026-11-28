@@ -1,0 +1,13 @@
+id: 8-1
+name: Starry Hollow
+tutorial: night
+optimal: 7
+par: 10
+grid:
+# # # # # #
+# a A . . #
+R . . a P #
+# D # # # #
+# . B 1 1 C
+# . . . . #
+# # # # # #

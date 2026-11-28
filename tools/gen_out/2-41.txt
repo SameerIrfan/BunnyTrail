@@ -1,0 +1,13 @@
+id: 2-41
+name: Pine Grove
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# . . # . . #
+R . . # . a #
+# H 1 1 1 . #
+# X # # # K #
+# . A A . . #
+# . . P 2 2 C
+# # # # # # #

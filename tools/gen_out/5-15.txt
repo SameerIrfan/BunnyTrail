@@ -1,0 +1,13 @@
+id: 5-15
+name: Snowy Peak
+optimal: 7
+par: 10
+grid:
+# # # # # #
+# . . O . #
+R . . B . #
+# ~ # # ~ #
+# 1 I # # #
+# 1 . . . #
+# I . # . C
+# # # # # #

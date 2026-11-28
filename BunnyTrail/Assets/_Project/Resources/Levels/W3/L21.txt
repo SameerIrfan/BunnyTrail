@@ -1,0 +1,12 @@
+id: 3-21
+name: Velvet Patch
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# P . . a . #
+R . 1 1 . . #
+# # # D # # #
+# . . . B . #
+# B 3 3 2 2 C
+# # # # # # #

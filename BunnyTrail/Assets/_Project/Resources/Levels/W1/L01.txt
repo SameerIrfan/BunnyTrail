@@ -1,0 +1,11 @@
+id: 1-1
+name: The First Carrot
+tutorial: swipe_log
+optimal: 1
+par: 3
+grid:
+# # . # #
+~ ~ 1 ~ ~
+R . 1 . C
+~ ~ . ~ ~
+# # . # #

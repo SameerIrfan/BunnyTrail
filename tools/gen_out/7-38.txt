@@ -1,0 +1,12 @@
+id: 7-38
+name: Starfish Shore
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . . 1 ~ B #
+# B I 1 ~ . #
+# . . 1 ~ 2 C
+R . 3 3 ~ 2 #
+# . B . # . #
+# # # # # # #

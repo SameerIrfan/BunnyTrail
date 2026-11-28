@@ -1,0 +1,12 @@
+id: 5-43
+name: Frosty Rink
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# 1 . ~ . . #
+# 1 # # . . #
+R . O ~ B . #
+# B I # . . C
+# # . ~ I . #
+# # # # # # #

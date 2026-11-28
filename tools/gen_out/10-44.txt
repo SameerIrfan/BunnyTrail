@@ -1,0 +1,13 @@
+id: 10-44
+name: Royal Keep
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+R 2 . A V a #
+# 2 . . B # #
+# I . a 1 1 #
+# # # # # D #
+# . . . 3 3 C
+# . . . . . #
+# # # # # # #

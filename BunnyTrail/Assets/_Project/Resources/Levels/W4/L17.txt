@@ -1,0 +1,12 @@
+id: 4-17
+name: Russet Barn
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . D . B B #
+R . ~ . 1 1 #
+# . # B 2 2 C
+# A # . . . #
+# a # . . . #
+# # # # # # #

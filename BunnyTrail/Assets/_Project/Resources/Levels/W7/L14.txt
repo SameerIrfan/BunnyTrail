@@ -1,0 +1,12 @@
+id: 7-14
+name: Seashell Reef
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R . ~ B . # #
+# . # # . B #
+# . # B 1 1 #
+# . # . 2 2 #
+# . # . # . C
+# # # # # # #

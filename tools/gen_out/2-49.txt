@@ -1,0 +1,13 @@
+id: 2-49
+name: Hazel Trail
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . . . B . #
+R . . V 1 1 #
+# H H . . . #
+# . . . a . #
+# X # # # # #
+# . . . P . C
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 9-45
+name: Sprinkle Path
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R 1 V . B . #
+# 1 P P . . #
+# . . . . . #
+# . . . V . #
+# # # # ~ # #
+# . . # I . C
+# # # # # # #

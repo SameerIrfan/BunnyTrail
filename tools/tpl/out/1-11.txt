@@ -1,0 +1,11 @@
+id: 1-11
+name: Button Garden
+tutorial: plate
+grid:
+# # # # # # #
+# . B . . . #
+# . . . a . #
+R . . 1 1 . #
+# # # D # # #
+# . . . . . C
+# # # # # # #

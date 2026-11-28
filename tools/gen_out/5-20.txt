@@ -1,0 +1,13 @@
+id: 5-20
+name: Winter Glide
+optimal: 7
+par: 10
+grid:
+# # # # # # #
+# . . a a . #
+# . . . O . #
+# . I . . B #
+R . . . I B #
+# # # # # D #
+# . . . . . C
+# # # # # # #

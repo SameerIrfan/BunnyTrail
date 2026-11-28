@@ -1,0 +1,12 @@
+id: 7-20
+name: Seashell Cove
+optimal: 8
+par: 11
+grid:
+# # # # # #
+R 1 . . # #
+# 1 . . . #
+# ~ ~ # # #
+# . I . . C
+# . B B . #
+# # # # # #

@@ -1,0 +1,13 @@
+id: 10-8
+name: Banner Feast
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R . D . . # #
+# a # 1 1 I #
+# . # V B . #
+# A # A # . #
+# . # . . . C
+# # # . . . #
+# # # # # # #

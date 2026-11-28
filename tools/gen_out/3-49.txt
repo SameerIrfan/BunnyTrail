@@ -1,0 +1,13 @@
+id: 3-49
+name: Velvet Hollow
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# B . . D B #
+# a . . # . C
+R 1 2 2 # B #
+# 1 . . D B #
+# . . a # . #
+# # . . # . #
+# # # # # # #

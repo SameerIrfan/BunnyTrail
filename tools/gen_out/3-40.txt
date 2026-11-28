@@ -1,0 +1,12 @@
+id: 3-40
+name: Puffball Grotto
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . . a . # #
+R . P 2 2 # #
+# B B . B . #
+# # # # # X #
+# . . . 1 1 C
+# # # # # # #

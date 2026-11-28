@@ -1,0 +1,13 @@
+id: 8-22
+name: Hushed Hollow
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . . # . . #
+# . . # . . #
+# A . # A . #
+R . B # . 1 C
+# A # # 2 1 #
+# . P K 2 . #
+# # # # # # #

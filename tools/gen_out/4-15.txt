@@ -1,0 +1,13 @@
+id: 4-15
+name: Chestnut Barn
+optimal: 7
+par: 10
+grid:
+# # # # # # #
+R . . . . . #
+# . A . . a #
+# . A 2 2 . #
+# # # # # X #
+# . . A 1 1 C
+# . . . . . #
+# # # # # # #

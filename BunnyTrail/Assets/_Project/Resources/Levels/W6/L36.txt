@@ -1,0 +1,13 @@
+id: 6-36
+name: Cherry Arbor
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# . # . . 3 C
+# a # . . 3 #
+# B D . . V #
+# . # 1 2 2 #
+# B # 1 . B #
+R . # 1 . . #
+# # # # # # #

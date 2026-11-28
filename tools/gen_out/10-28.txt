@@ -1,0 +1,13 @@
+id: 10-28
+name: Banner Court
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# . a . . . #
+# . . 1 1 # #
+R . H . . B #
+# # D # # D #
+# . P B . . #
+# . B 2 2 2 C
+# # # # # # #

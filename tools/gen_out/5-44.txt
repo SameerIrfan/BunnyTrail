@@ -1,0 +1,12 @@
+id: 5-44
+name: Winter Rink
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# . . # B I #
+# . . ~ O . C
+# . . # . I #
+R . I ~ I . #
+# . # # . # #
+# # # # # # #

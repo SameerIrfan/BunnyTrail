@@ -1,0 +1,13 @@
+id: 9-38
+name: Caramel Lane
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# . # I . A #
+# . # H . . C
+# . X 1 1 I #
+R . # ~ # 2 #
+# a # . . 2 #
+# B # . . . #
+# # # # # # #

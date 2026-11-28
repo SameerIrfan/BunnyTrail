@@ -1,0 +1,12 @@
+id: 10-39
+name: Throne Garden
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# a # . . 1 #
+R . # . . 1 #
+# V D . I # #
+# B # 2 2 B #
+# a # . B . C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 7-50
+name: Lagoon Dunes
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# B 2 I . . #
+R . 2 . . . #
+# # ~ ~ # # #
+# . . 1 B . #
+# B . 1 B . C
+# # # # # # #

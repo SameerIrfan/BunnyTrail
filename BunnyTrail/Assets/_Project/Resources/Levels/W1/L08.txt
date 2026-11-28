@@ -1,0 +1,11 @@
+id: 1-8
+name: Puddle Path
+optimal: 5
+par: 7
+grid:
+# # # # # # #
+# . 2 . B . #
+R . 2 ~ . . #
+# 1 1 ~ B . #
+# # . ~ . . C
+# # # # # # #

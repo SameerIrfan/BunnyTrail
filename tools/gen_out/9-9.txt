@@ -1,0 +1,12 @@
+id: 9-9
+name: Sprinkle Street
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . . . ~ # #
+# B . # ~ . #
+R . H A ~ . #
+# ~ 1 . ~ I #
+# . 1 P ~ . C
+# # # # # # #

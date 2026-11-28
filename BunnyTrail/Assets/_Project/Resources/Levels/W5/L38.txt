@@ -1,0 +1,13 @@
+id: 5-38
+name: Glacier Pond
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# I O I . a #
+# . 3 3 2 2 #
+R . . a . . #
+# # D # # # #
+# 1 1 . B . C
+# . . . . . #
+# # # # # # #

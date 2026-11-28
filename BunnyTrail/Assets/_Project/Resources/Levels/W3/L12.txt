@@ -1,0 +1,13 @@
+id: 3-12
+name: Glowcap Patch
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# . . . . . #
+R . . B . . #
+# 2 2 a a . #
+# . B 1 1 . #
+# D # X # # #
+# . # B . . C
+# # # # # # #

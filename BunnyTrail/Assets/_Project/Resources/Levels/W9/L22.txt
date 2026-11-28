@@ -1,0 +1,12 @@
+id: 9-22
+name: Caramel Hill
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# . . a . . #
+# P . . . . #
+R . V . 2 2 #
+# D # # D # #
+# . I A 1 1 C
+# # # # # # #

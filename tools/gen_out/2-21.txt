@@ -1,0 +1,12 @@
+id: 2-21
+name: Misty Roots
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# B 1 1 # . #
+# . # P D . C
+R . P . # . #
+# 2 2 3 D . #
+# a . 3 # . #
+# # # # # # #

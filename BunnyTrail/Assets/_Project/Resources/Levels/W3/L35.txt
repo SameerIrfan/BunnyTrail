@@ -1,0 +1,12 @@
+id: 3-35
+name: Fairy Grotto
+optimal: 8
+par: 11
+grid:
+# # # # # #
+R . . a . #
+# B . . . #
+# # # D # #
+# . B 1 1 C
+# 2 2 B . #
+# # # # # #

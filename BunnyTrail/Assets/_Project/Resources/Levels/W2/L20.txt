@@ -1,0 +1,13 @@
+id: 2-20
+name: Heart of the Forest
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# 4 4 4 . B #
+R . . . . a #
+# H 1 2 . . #
+# . 1 2 . . #
+# ~ # X # K #
+# A B . 3 3 C
+# # # # # # #

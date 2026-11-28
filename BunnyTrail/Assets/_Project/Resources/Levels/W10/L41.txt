@@ -1,0 +1,13 @@
+id: 10-41
+name: Castle Bridge
+optimal: 16
+par: 21
+grid:
+# # # # # # #
+# . . ~ # . #
+# . . . # . C
+# . . B # I #
+R . . P # I #
+# 1 1 2 D H #
+# a . 2 ~ . #
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 8-28
+name: Glimmer Garden
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# A P . B . #
+# . . . . . #
+# 1 1 . . B #
+R . a . . . #
+# # # # X # #
+# . . . T . C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 1-32
+name: Honeybee Hedge
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . # B B . #
+R 1 # 2 . . #
+# 1 ~ 2 . . #
+# B ~ 2 . . C
+# . ~ . . B #
+# # # # # # #

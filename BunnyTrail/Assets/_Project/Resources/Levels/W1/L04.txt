@@ -1,0 +1,11 @@
+id: 1-4
+name: Crate Expectations
+tutorial: crate
+optimal: 2
+par: 4
+grid:
+# # # # # #
+# . # . # #
+R B . B . C
+# . # . # #
+# # # # # #

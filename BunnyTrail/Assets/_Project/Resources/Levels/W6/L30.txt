@@ -1,0 +1,13 @@
+id: 6-30
+name: Plum Grove
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . H . # . #
+R . . B # . #
+# . B H # . #
+# a 1 1 # # #
+# . . 2 D . #
+# # . 2 D . C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 8-18
+name: Glimmer Lullaby
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . 1 P A A #
+# . 1 . a A #
+R . 1 . 2 2 #
+# # X # # X #
+# . . . . . C
+# # # # # # #

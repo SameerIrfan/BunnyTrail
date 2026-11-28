@@ -1,0 +1,12 @@
+id: 8-33
+name: Starry Meadow
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . . . 4 4 #
+# . . 1 1 1 #
+# # 2 2 A A #
+# # K ~ # # #
+# B . 3 3 . C
+# # # # # # #

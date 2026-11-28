@@ -1,0 +1,13 @@
+id: 3-19
+name: Morel Patch
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# B B D B 1 #
+# 2 2 X . 1 #
+R . B # . . C
+# . . # . . #
+# a . # . . #
+# . . # . . #
+# # # # # # #

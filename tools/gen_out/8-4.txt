@@ -1,0 +1,12 @@
+id: 8-4
+name: Twilight Meadow
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# B A # . . #
+R . a . a . #
+# 1 1 1 . . #
+# X # ~ # # #
+# A A T . . C
+# # # # # # #

@@ -1,0 +1,9 @@
+id: 2-5
+name: Double Trouble
+grid:
+# # # # # # #
+# . A . # . #
+R 1 . . T . #
+# 1 . . # . #
+# B . . T . C
+# # # # # # #

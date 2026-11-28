@@ -1,0 +1,13 @@
+id: 2-31
+name: Misty Nook
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . . . . B #
+# . . . . . #
+# a . . . . #
+# # D X # # #
+# B H H B . C
+# . . 1 1 1 #
+# # # # # # #

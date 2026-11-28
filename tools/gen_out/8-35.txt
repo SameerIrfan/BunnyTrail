@@ -1,0 +1,12 @@
+id: 8-35
+name: Glimmer Dell
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# # . . . . #
+# . 2 . . . #
+# . 2 . # P #
+# . 2 1 1 1 C
+R . A B B . #
+# # # # # # #

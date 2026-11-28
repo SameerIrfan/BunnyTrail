@@ -1,0 +1,13 @@
+id: 8-50
+name: Moonlit Hollow
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# . # . . 1 #
+# . # A . 1 #
+# . K 2 2 1 #
+# a # . . . C
+R 3 # A . . #
+# 3 X A . . #
+# # # # # # #

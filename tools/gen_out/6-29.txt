@@ -1,0 +1,12 @@
+id: 6-29
+name: Petal Grove
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . . B # . #
+R . . B D H #
+# V H H # . C
+# B . . # . #
+# . . a # . #
+# # # # # # #

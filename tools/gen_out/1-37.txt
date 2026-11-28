@@ -1,0 +1,12 @@
+id: 1-37
+name: Clover Picnic
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . O B D # #
+# . B . # . #
+# a 1 2 # . #
+# # 1 2 # . C
+R . . . ~ . #
+# # # # # # #

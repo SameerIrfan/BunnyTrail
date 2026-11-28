@@ -1,0 +1,9 @@
+id: 2-3
+name: Prickly Problem
+tutorial: thorn,acorn
+grid:
+# # # # # # #
+# A . 1 1 . #
+R . . . # . #
+# . . . T . C
+# # # # # # #

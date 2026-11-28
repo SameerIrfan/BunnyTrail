@@ -1,0 +1,13 @@
+id: 9-50
+name: Gumdrop Hill
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . B . . . #
+# I 1 1 # . #
+R . P I . . #
+# # . . . . #
+# # # ~ # # #
+# . . A I . C
+# # # # # # #

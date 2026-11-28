@@ -1,0 +1,12 @@
+id: 8-5
+name: Lantern Lullaby
+optimal: 7
+par: 10
+grid:
+# # # # # # #
+# . . B . . #
+R . 2 2 . . #
+# # ~ # # # #
+# . . . 1 1 C
+# . P . . . #
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 2-22
+name: Acorn Thicket
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . . # . . #
+R . A 1 1 . #
+# H 2 . . # #
+# V 2 . a . #
+# X # # X # #
+# . . . B . C
+# # # # # # #

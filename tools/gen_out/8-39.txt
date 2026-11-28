@@ -1,0 +1,12 @@
+id: 8-39
+name: Midnight Garden
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# B # . . . #
+# a # . 3 3 C
+# . # A . . #
+# . # A 2 2 #
+R . X 1 1 A #
+# # # # # # #

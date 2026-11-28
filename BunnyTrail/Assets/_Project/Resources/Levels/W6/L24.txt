@@ -1,0 +1,12 @@
+id: 6-24
+name: Rosy Orchard
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# a V 2 2 # #
+R . B H . # #
+# # a 1 1 B #
+# # D X # # #
+# . . . 3 3 C
+# # # # # # #

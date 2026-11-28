@@ -1,0 +1,13 @@
+id: 10-6
+name: Castle Square
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . . a 1 . #
+# 2 2 2 1 A #
+R . P A . I #
+# # # # X # #
+# . . . . . C
+# . . # . . #
+# # # # # # #

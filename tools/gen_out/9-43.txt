@@ -1,0 +1,12 @@
+id: 9-43
+name: Toffee Garden
+optimal: 16
+par: 21
+grid:
+# # # # # # #
+R . P # # . #
+# a H # . . #
+# I P X V H #
+# H a # # . C
+# # . # . . #
+# # # # # # #

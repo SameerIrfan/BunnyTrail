@@ -1,0 +1,12 @@
+id: 4-35
+name: Amber Woods
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+R . . 2 2 a #
+# . 1 1 A . #
+# # 3 3 . . #
+# # X # # # #
+# . . T . . C
+# # # # # # #

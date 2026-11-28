@@ -1,0 +1,12 @@
+id: 2-6
+name: Acorn Alley
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+# . 1 . . A #
+R . 1 . 2 2 #
+# # T # # . #
+# . A . # . #
+# . . . K . C
+# # # # # # #

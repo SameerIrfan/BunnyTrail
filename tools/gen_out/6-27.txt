@@ -1,0 +1,13 @@
+id: 6-27
+name: Peach Garden
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . B . . a #
+R . . 2 2 B #
+# # # # D # #
+# . # # . B #
+# . . . # . C
+# B 1 1 1 B #
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 6-28
+name: Plum Row
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . . a . . #
+# . . . . . #
+# . V B . . #
+# D # # # # #
+# H H . . . C
+# B B . . . #
+# # # # # # #

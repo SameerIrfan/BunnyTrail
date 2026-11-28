@@ -1,0 +1,12 @@
+id: 7-7
+name: Seashell Pier
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R 4 . ~ 1 . #
+# 4 ~ # 1 2 C
+# . B # 3 2 #
+# . . # 3 . #
+# . . # B . #
+# # # # # # #

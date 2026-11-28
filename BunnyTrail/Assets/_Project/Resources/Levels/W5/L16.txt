@@ -1,0 +1,12 @@
+id: 5-16
+name: Chilly Path
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . . . # . #
+R . a . 1 1 #
+# I . I . a #
+# ~ D # # # #
+# I I . B . C
+# # # # # # #

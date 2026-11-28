@@ -1,0 +1,12 @@
+id: 9-18
+name: Sugar Swirl
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . . # P P #
+R 2 . D V . #
+# 2 . # 1 I #
+# . a # 1 . #
+# . V X # . C
+# # # # # # #

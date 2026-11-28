@@ -1,0 +1,13 @@
+id: 2-37
+name: Pine Clearing
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . . P # . C
+# . . . # A #
+# V 1 1 X H #
+# . a . # B #
+R . . . X . #
+# . . . # . #
+# # # # # # #

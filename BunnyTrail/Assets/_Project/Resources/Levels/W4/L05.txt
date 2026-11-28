@@ -1,0 +1,11 @@
+id: 4-5
+name: Golden Path
+optimal: 5
+par: 7
+grid:
+# # # # # # #
+R . . 1 1 A #
+# . 2 2 . . #
+# # # # # K #
+# . . 3 3 3 C
+# # # # # # #

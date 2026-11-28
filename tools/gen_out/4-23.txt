@@ -1,0 +1,12 @@
+id: 4-23
+name: Chestnut Orchard
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R . 1 1 1 . #
+# . # . . . C
+# A . # . . #
+# . 3 . . . #
+# A 3 2 2 . #
+# # # # # # #

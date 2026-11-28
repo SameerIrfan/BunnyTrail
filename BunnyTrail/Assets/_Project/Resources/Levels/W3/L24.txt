@@ -1,0 +1,12 @@
+id: 3-24
+name: Morel Spores
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R . . B . 2 #
+# . 1 1 1 2 #
+# . . . a a #
+# D # D # # #
+# . . B 3 3 C
+# # # # # # #

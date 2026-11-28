@@ -1,0 +1,12 @@
+id: 2-44
+name: Fern Thicket
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . B 1 1 A #
+# . # B A A #
+# # ~ K # # #
+# . . . # . #
+# . . . A . C
+# # # # # # #

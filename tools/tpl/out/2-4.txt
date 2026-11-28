@@ -1,0 +1,10 @@
+id: 2-4
+name: Crumbly Wall
+tutorial: cracked
+grid:
+# # # # # # #
+# . A . # . #
+R . . . K 1 C
+# . . . # 1 #
+# . . . . . #
+# # # # # # #

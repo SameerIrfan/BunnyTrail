@@ -1,0 +1,12 @@
+id: 8-26
+name: Hushed Lane
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . B . A . #
+# . . # A a #
+# # X # # # #
+# 1 1 . . B #
+# A 2 2 . . C
+# # # # # # #

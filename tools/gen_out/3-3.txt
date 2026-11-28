@@ -1,0 +1,13 @@
+id: 3-3
+name: Toadstool Ring
+optimal: 7
+par: 10
+grid:
+# # # # # # #
+# . B . . 1 #
+# . 2 2 2 1 #
+# . . a . . #
+R . . a 3 3 #
+# D # # # # #
+# . . . . . C
+# # # # # # #

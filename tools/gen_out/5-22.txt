@@ -1,0 +1,12 @@
+id: 5-22
+name: Chilly Hills
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# B . # . # #
+# . B # . 2 C
+# . 3 ~ ~ 2 #
+R 1 3 # . I #
+# 1 . # . . #
+# # # # # # #

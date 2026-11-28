@@ -1,0 +1,12 @@
+id: 7-41
+name: Seashell Sandbar
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . B B . B #
+# . 3 3 3 a #
+# # # # D ~ #
+# . B 1 1 2 C
+# . . . . 2 #
+# # # # # # #

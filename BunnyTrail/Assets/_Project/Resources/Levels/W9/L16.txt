@@ -1,0 +1,12 @@
+id: 9-16
+name: Marshmallow Street
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . 1 a 2 2 #
+# . 1 a . V #
+# D # # # ~ #
+# A . B A . C
+# . # . . A #
+# # # # # # #

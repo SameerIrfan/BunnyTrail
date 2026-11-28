@@ -1,0 +1,12 @@
+id: 2-26
+name: Firefly Grove
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . ~ . . . #
+R . ~ 1 2 2 #
+# . ~ 1 . H #
+# . ~ A # 3 C
+# . ~ . B 3 #
+# # # # # # #

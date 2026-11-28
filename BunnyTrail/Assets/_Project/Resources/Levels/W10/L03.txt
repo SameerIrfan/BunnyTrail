@@ -1,0 +1,12 @@
+id: 10-3
+name: Noble Gate
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# B . . # . #
+# . . . D B #
+# V . . # B #
+R . . H D B #
+# . a . # . C
+# # # # # # #

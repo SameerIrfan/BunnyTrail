@@ -1,0 +1,13 @@
+id: 1-30
+name: Buttercup Field
+optimal: 7
+par: 10
+grid:
+# # # # # # #
+# . . . . . #
+R . . . . . #
+# 1 1 1 . . #
+# ~ # ~ # # #
+# B . 2 2 . C
+# . . B B . #
+# # # # # # #

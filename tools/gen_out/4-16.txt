@@ -1,0 +1,13 @@
+id: 4-16
+name: Chestnut Leaves
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . . A K T #
+# . T # # . #
+# 2 # . # . #
+# 2 . . # 1 #
+# . a . D 1 #
+R . # . # . C
+# # # # # # #

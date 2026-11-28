@@ -1,0 +1,13 @@
+id: 8-17
+name: Firefly Path
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . A . 2 . #
+# . . . 2 a #
+R . . . 3 3 #
+# . 1 1 . . #
+# # X X # # #
+# . . A A . C
+# # # # # # #

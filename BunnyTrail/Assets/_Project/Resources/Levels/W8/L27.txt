@@ -1,0 +1,12 @@
+id: 8-27
+name: Lantern Nook
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . . X A A #
+# . . # 1 B #
+# a . # 1 2 C
+# . A # . 2 #
+# . . # # . #
+# # # # # # #

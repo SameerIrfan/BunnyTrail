@@ -1,0 +1,12 @@
+id: 10-17
+name: Carrot Gate
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . B ~ ~ . #
+# 2 2 . ~ . #
+# I P . ~ I #
+# 1 1 . # . C
+# B ~ . ~ . #
+# # # # # # #

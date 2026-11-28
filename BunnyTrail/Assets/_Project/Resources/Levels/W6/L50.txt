@@ -1,0 +1,13 @@
+id: 6-50
+name: Petal Garden
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . # . # . #
+# B B . H a #
+# 2 2 . B B #
+# # # # # X #
+# . . 1 1 1 C
+# . . . . . #
+# # # # # # #

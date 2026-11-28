@@ -1,0 +1,13 @@
+id: 1-14
+name: Twin Buttons
+tutorial: multi_plate
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+# . a . 1 B #
+R . . . 1 . #
+# . . . a . #
+# # D # # # #
+# . . B . . C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 7-16
+name: Breezy Shore
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . . . ~ 2 #
+# . 1 1 # 2 #
+# B a . X B #
+# . . I # B #
+R . . . # . C
+# # # # # # #

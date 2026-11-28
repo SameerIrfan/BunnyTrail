@@ -1,0 +1,12 @@
+id: 9-17
+name: Sprinkle Lane
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . . . B . #
+# a 1 . . # #
+R . 1 A A . #
+# X # ~ # # #
+# . . V P . C
+# # # # # # #

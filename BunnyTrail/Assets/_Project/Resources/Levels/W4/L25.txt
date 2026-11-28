@@ -1,0 +1,12 @@
+id: 4-25
+name: Harvest Leaves
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+R 2 a . 1 1 #
+# 2 . . . . #
+# D ~ # # # #
+# 3 3 3 B . #
+# # . . . . C
+# # # # # # #

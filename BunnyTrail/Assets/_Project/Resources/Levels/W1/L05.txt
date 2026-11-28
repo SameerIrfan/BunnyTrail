@@ -1,0 +1,12 @@
+id: 1-5
+name: Log Jam
+tutorial: undo
+optimal: 4
+par: 6
+grid:
+# # # # # #
+# . . . . #
+R 2 . . . #
+# 2 . . . #
+# B . 1 1 C
+# # # # # #

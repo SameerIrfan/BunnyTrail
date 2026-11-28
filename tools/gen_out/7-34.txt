@@ -1,0 +1,12 @@
+id: 7-34
+name: Tidal Inlet
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# 1 1 1 B . #
+R . 2 2 . . #
+# ~ # # # # #
+# . . # B . C
+# I I . . B #
+# # # # # # #

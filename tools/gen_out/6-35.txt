@@ -1,0 +1,13 @@
+id: 6-35
+name: Plum Orchard
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# B . . . . #
+# . 1 1 . . #
+R . V . . a #
+# # X # # D #
+# . . . V . #
+# . . . H . C
+# # # # # # #

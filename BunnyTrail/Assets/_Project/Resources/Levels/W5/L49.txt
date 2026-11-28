@@ -1,0 +1,13 @@
+id: 5-49
+name: Snowy Glide
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . # . . . #
+R . . I . . #
+# a O O . . #
+# I . . I . #
+# D # # # # #
+# . I . B . C
+# # # # # # #

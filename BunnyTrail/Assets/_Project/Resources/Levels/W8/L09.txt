@@ -1,0 +1,13 @@
+id: 8-9
+name: Starry Hollow
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . . A . . #
+R . . . a . #
+# X # # # # #
+# P B 2 2 2 C
+# . . B . . #
+# . # 1 1 . #
+# # # # # # #

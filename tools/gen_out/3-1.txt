@@ -1,0 +1,12 @@
+id: 3-1
+name: Glowcap Grotto
+tutorial: mushroom
+optimal: 4
+par: 6
+grid:
+# # # # # # #
+# a . B . . #
+R . B a . . #
+# # # # # X #
+# . . . 1 1 C
+# # # # # # #

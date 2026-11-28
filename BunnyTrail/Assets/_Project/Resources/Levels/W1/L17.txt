@@ -1,0 +1,12 @@
+id: 1-17
+name: Two Gates
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# . a . . b #
+R . 1 . . . #
+# . 1 2 2 . #
+# # D # # E #
+# . B . B . C
+# # # # # # #

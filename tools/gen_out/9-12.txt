@@ -1,0 +1,12 @@
+id: 9-12
+name: Sugar Hill
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# P B . a . #
+R . # A A . #
+# # # # X D #
+# . ~ . V . #
+# . . . . . C
+# # # # # # #

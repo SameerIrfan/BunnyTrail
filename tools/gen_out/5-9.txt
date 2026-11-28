@@ -1,0 +1,13 @@
+id: 5-9
+name: Frosty Hills
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# I . I ~ . C
+# . . O # . #
+# . I . ~ O #
+# . . . # # #
+R . B . # . #
+# . . . ~ . #
+# # # # # # #

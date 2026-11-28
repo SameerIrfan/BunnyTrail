@@ -1,0 +1,12 @@
+id: 2-36
+name: Bramble Thicket
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . . . 2 2 #
+# . A . B . #
+# 1 1 1 V B #
+# # # # ~ # #
+# . . . A . C
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 3-29
+name: Button Garden
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R 3 . . . P #
+# 3 a . . . #
+# D D # # # #
+# . 1 1 . . #
+# . 2 2 . . C
+# . . . B . #
+# # # # # # #

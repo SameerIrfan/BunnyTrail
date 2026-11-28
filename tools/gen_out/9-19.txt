@@ -1,0 +1,13 @@
+id: 9-19
+name: Cupcake Lane
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . . . . . #
+# . a . . . #
+R . . . . P #
+# D D # # # #
+# . V P P . #
+# . P P P . C
+# # # # # # #

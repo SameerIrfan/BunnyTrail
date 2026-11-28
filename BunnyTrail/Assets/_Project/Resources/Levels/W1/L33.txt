@@ -1,0 +1,13 @@
+id: 1-33
+name: Poppy Patch
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . # B 1 1 C
+# a D B . B #
+# . # . B # #
+R . ~ . . . #
+# . # . . . #
+# . # . . . #
+# # # # # # #

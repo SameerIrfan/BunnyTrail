@@ -1,0 +1,13 @@
+id: 6-6
+name: Rosy Swing
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# B . . # . #
+# . . . # . #
+# 1 1 . # . C
+# B a . D B #
+R . 2 2 D . #
+# a . . # . #
+# # # # # # #

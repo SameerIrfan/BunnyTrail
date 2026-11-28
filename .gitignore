@@ -1,0 +1,39 @@
+# Unity (project lives in BunnyTrail/)
+BunnyTrail/[Ll]ibrary/
+BunnyTrail/[Tt]emp/
+BunnyTrail/[Oo]bj/
+BunnyTrail/[Bb]uild/
+BunnyTrail/[Bb]uilds/
+BunnyTrail/[Ll]ogs/
+BunnyTrail/[Uu]ser[Ss]ettings/
+BunnyTrail/[Mm]emoryCaptures/
+BunnyTrail/[Rr]ecordings/
+BunnyTrail/Assets/Plugins/Editor/JetBrains*
+BunnyTrail/.vs/
+BunnyTrail/.idea/
+BunnyTrail/*.csproj
+BunnyTrail/*.sln
+BunnyTrail/*.slnx
+BunnyTrail/*.user
+BunnyTrail/*.pidb
+BunnyTrail/*.booproj
+BunnyTrail/*.svd
+BunnyTrail/*.pdb
+BunnyTrail/*.mdb
+BunnyTrail/*.opendb
+BunnyTrail/*.VC.db
+BunnyTrail/*.apk
+BunnyTrail/*.aab
+BunnyTrail/*.unitypackage
+BunnyTrail/crashlytics-build.properties
+BunnyTrail/Assets/StreamingAssets/aa*
+# tools
+tools/**/bin/
+tools/**/obj/
+tools/out/
+# builds & secrets
+Builds/
+*.keystore
+*.jks
+keystore.properties
+*.log

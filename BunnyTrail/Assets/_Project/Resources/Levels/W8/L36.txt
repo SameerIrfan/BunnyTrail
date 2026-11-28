@@ -1,0 +1,13 @@
+id: 8-36
+name: Twilight Path
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . . . . . #
+# B . . . a #
+# # # X # # #
+# A A 1 1 . #
+# 3 3 2 . . C
+# . . 2 . . #
+# # # # # # #

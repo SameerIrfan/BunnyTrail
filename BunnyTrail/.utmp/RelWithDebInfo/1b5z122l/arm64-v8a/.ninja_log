@@ -1,0 +1,23 @@
+# ninja log v5
+9	1215	8172382300070960	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	5cb37cd8649f6b96
+55	257	8172382290540076	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	9763d7938d74a6d7
+258	444	8172382292253154	D:/BunnyTrail/BunnyTrail/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1b5z122l/obj/arm64-v8a/libswappywrapper.so	236d41dcdbc24028
+34	976	8172382297712065	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	32ac6252f80f1226
+22	978	8172382297737292	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	dba82ac651dc826c
+41	1005	8172382297983157	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	86a8565d941673d5
+3	1031	8172382298258459	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	7a2572d0c7864b8
+15	1003	8172382297958957	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	25931ffced489288
+48	1188	8172382299839914	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	a35f82b10e4e629a
+28	1154	8172382299489681	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	6667113d46d298c1
+1215	1296	8172382300879161	D:/BunnyTrail/BunnyTrail/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1b5z122l/obj/arm64-v8a/libgame.so	e6eb7b204ab3d63c
+55	142	8172383999160012	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	9763d7938d74a6d7
+142	265	8172384000242019	D:/BunnyTrail/BunnyTrail/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1b5z122l/obj/arm64-v8a/libswappywrapper.so	236d41dcdbc24028
+24	612	8172384003834538	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	dba82ac651dc826c
+18	629	8172384003997103	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	25931ffced489288
+35	635	8172384004080887	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	32ac6252f80f1226
+42	647	8172384004171386	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	86a8565d941673d5
+3	670	8172384004423836	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	7a2572d0c7864b8
+49	719	8172384004909154	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	a35f82b10e4e629a
+29	789	8172384005598353	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	6667113d46d298c1
+11	858	8172384006278920	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	5cb37cd8649f6b96
+858	935	8172384007060144	D:/BunnyTrail/BunnyTrail/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1b5z122l/obj/arm64-v8a/libgame.so	e6eb7b204ab3d63c

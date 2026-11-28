@@ -1,0 +1,13 @@
+id: 7-6
+name: Tidal Shore
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# B a . . . #
+# B . B . . #
+R 1 # . B . #
+# 1 . 2 2 2 #
+# # ~ # D # #
+# . . . . . C
+# # # # # # #

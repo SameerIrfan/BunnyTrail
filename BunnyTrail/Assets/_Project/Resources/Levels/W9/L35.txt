@@ -1,0 +1,12 @@
+id: 9-35
+name: Marshmallow Garden
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R 1 P V a . #
+# 1 . P V B #
+# . . . # . #
+# # X # # # #
+# . ~ . . . C
+# # # # # # #

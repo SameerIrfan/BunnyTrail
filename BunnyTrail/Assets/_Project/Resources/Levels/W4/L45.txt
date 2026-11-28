@@ -1,0 +1,13 @@
+id: 4-45
+name: Russet Woods
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R . # . . . C
+# A # A . . #
+# . # . # T #
+# . ~ A . B #
+# # # . . T #
+# . # . . . #
+# # # # # # #

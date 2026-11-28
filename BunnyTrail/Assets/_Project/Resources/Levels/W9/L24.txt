@@ -1,0 +1,12 @@
+id: 9-24
+name: Lollipop Hill
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# I a 1 1 . #
+R . H P P . #
+# # # # ~ X #
+# B . . A . #
+# . . . . . C
+# # # # # # #

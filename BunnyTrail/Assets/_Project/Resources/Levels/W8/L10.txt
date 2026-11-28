@@ -1,0 +1,13 @@
+id: 8-10
+name: Moonlit Dell
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# . a . . . #
+# . . # . 2 #
+R . . . . 2 #
+# . . B B 2 #
+# # # D # D #
+# . . A 1 1 C
+# # # # # # #

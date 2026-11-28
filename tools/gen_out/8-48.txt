@@ -1,0 +1,12 @@
+id: 8-48
+name: Firefly Glade
+optimal: 16
+par: 21
+grid:
+# # # # # # #
+# a . . # . #
+# . A B # . C
+# A B . D 1 #
+# 2 2 2 K 1 #
+R . . . # P #
+# # # # # # #

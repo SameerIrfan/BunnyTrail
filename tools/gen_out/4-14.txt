@@ -1,0 +1,12 @@
+id: 4-14
+name: Golden Woods
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R . 2 2 2 B #
+# A 3 3 . . #
+# # # ~ K # #
+# . . . . . #
+# . . . 1 1 C
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 8-30
+name: Midnight Glade
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# B . . . A #
+# A a . . . #
+R . 1 1 1 . #
+# # D # # ~ #
+# . . . . 2 C
+# . . . . 2 #
+# # # # # # #

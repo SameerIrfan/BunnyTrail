@@ -1,0 +1,13 @@
+id: 7-48
+name: Driftwood Shore
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+R . B . # . #
+# a . I # . #
+# 3 3 ~ # . #
+# 2 2 . # . #
+# 1 1 1 D # #
+# B B . ~ . C
+# # # # # # #

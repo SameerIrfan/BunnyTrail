@@ -1,0 +1,12 @@
+id: 6-49
+name: Rosy Arbor
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# B . . H B #
+# . a . 2 2 #
+R . . 1 1 V #
+# # # # D # #
+# . 3 3 . . C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 10-34
+name: Royal Road
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+R . 2 2 . A #
+# a . . . . #
+# # ~ # D # #
+# . B 1 1 1 #
+# I . T 3 3 C
+# # # # # # #

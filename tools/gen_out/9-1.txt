@@ -1,0 +1,13 @@
+id: 9-1
+name: Sprinkle Swirl
+tutorial: candy
+optimal: 7
+par: 10
+grid:
+# # # # # # #
+# . a I # . #
+R 2 . P # . #
+# 2 1 1 # . #
+# B . . ~ . C
+# . # . D # #
+# # # # # # #

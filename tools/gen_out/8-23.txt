@@ -1,0 +1,12 @@
+id: 8-23
+name: Starry Lullaby
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R 2 . A . A #
+# 2 . 1 1 1 #
+# . . a . P #
+# # # X D # #
+# . . . P . C
+# # # # # # #

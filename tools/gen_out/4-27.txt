@@ -1,0 +1,13 @@
+id: 4-27
+name: Cider Stack
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R . . . T . #
+# . # . . . #
+# . A B . a #
+# # X # # # #
+# 1 1 . . . C
+# . A . . B #
+# # # # # # #

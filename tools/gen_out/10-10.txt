@@ -1,0 +1,12 @@
+id: 10-10
+name: Banner Garden
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# A X H H . #
+R . # V . . #
+# . # . 1 I #
+# . # . 1 . #
+# a # . . . C
+# # # # # # #

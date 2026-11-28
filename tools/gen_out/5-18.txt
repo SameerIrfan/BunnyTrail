@@ -1,0 +1,12 @@
+id: 5-18
+name: Frosty Peak
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . . # . I #
+# . B # 1 I #
+# . . # 1 I #
+R . . # . 2 C
+# . . ~ . 2 #
+# # # # # # #

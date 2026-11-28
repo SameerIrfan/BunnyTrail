@@ -1,0 +1,13 @@
+id: 8-16
+name: Starry Bridge
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . A . . . #
+R . A . a a #
+# X D # # # #
+# . . A B 1 C
+# . . . A 1 #
+# . . . . . #
+# # # # # # #

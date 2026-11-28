@@ -1,0 +1,12 @@
+id: 7-4
+name: Breezy Sandbar
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . . # . . #
+# . B # . . #
+# . 2 # . B #
+R 3 2 D B 1 C
+# 3 a D . 1 #
+# # # # # # #

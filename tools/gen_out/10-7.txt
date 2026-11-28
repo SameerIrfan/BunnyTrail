@@ -1,0 +1,13 @@
+id: 10-7
+name: Throne Court
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . . . 2 a #
+# . . . 2 . #
+# 1 1 A P b #
+R . b . . . #
+# E X # # # #
+# . B I B . C
+# # # # # # #

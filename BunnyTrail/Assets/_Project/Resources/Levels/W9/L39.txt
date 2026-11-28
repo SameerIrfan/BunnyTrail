@@ -1,0 +1,12 @@
+id: 9-39
+name: Caramel Twist
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# . . # 1 1 #
+R . a # 2 H #
+# . V D 2 P #
+# . . # I . #
+# . . # A . C
+# # # # # # #

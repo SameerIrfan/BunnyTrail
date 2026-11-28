@@ -1,0 +1,13 @@
+id: 1-11
+name: Button Garden
+tutorial: plate
+optimal: 4
+par: 6
+grid:
+# # # # # # #
+# . B . . . #
+# . . . a . #
+R . . 1 1 . #
+# # # D # # #
+# . . . . . C
+# # # # # # #

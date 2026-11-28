@@ -1,0 +1,12 @@
+id: 6-39
+name: Peach Arbor
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# B B . . . #
+R 2 . 1 1 b #
+# 2 . V a a #
+# D # E # # #
+# . . H . . C
+# # # # # # #

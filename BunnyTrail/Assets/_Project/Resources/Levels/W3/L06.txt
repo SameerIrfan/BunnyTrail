@@ -1,0 +1,13 @@
+id: 3-6
+name: Violet Garden
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# . b . # . C
+# P . . # . #
+# a . B D 2 #
+# 3 1 1 # 2 #
+# 3 . . # . #
+R . a b E . #
+# # # # # # #

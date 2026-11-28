@@ -1,0 +1,12 @@
+id: 9-5
+name: Marshmallow Swirl
+optimal: 7
+par: 10
+grid:
+# # # # # # #
+# . . . a I #
+R . P a . . #
+# X # # D # #
+# A . I I . C
+# . . . # . #
+# # # # # # #

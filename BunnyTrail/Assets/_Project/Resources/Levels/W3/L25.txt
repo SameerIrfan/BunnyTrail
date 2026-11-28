@@ -1,0 +1,12 @@
+id: 3-25
+name: Violet Steps
+optimal: 7
+par: 10
+grid:
+# # # # # # #
+R 1 . a 3 3 #
+# 1 2 2 2 . #
+# . . . B . #
+# # # # D # #
+# . . # . . C
+# # # # # # #

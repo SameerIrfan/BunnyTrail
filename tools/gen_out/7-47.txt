@@ -1,0 +1,12 @@
+id: 7-47
+name: Coral Rockpool
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+R . B 1 1 1 #
+# . 2 2 2 . #
+# . . I . . #
+# # # ~ # # #
+# B I . 3 3 C
+# # # # # # #

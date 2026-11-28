@@ -1,0 +1,12 @@
+id: 1-34
+name: Meadow Picnic
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . . 3 3 . #
+R . # 2 O . #
+# . a 2 1 1 #
+# D # # # # #
+# . . . B . C
+# # # # # # #

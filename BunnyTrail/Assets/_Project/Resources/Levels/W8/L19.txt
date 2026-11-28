@@ -1,0 +1,13 @@
+id: 8-19
+name: Midnight Path
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R . . . . . #
+# A . . a . #
+# # # X # # #
+# B A A 2 2 C
+# A 1 1 1 . #
+# . . . . . #
+# # # # # # #

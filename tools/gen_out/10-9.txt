@@ -1,0 +1,12 @@
+id: 10-9
+name: Throne Tower
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# b b . . P #
+# . B V . . #
+R . a . H a #
+# # X # # E #
+# # B 1 1 1 C
+# # # # # # #

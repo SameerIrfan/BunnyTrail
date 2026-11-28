@@ -1,0 +1,13 @@
+id: 6-23
+name: Blossom Orchard
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . 2 2 2 a #
+R . 1 1 1 . #
+# H . . V a #
+# # # X # D #
+# . 4 4 . . #
+# . H 3 3 3 C
+# # # # # # #

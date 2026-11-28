@@ -1,0 +1,12 @@
+id: 6-10
+name: Spring Bough
+optimal: 7
+par: 10
+grid:
+# # # # # # #
+# . . . . . #
+# 2 . . . . #
+# 2 . V 1 1 C
+R . # . # . #
+# . B V . . #
+# # # # # # #

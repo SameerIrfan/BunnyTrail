@@ -1,0 +1,12 @@
+id: 1-24
+name: Breezy Corner
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . 2 2 . . #
+R . 3 a B O #
+# . 3 . . . #
+# # # D # # #
+# . B 1 1 . C
+# # # # # # #

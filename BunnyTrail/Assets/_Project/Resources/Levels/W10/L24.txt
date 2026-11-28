@@ -1,0 +1,12 @@
+id: 10-24
+name: Carrot Road
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . . # a B #
+# 2 2 B . . #
+# ~ # # # X #
+# . . ~ B I #
+# . . 1 1 1 C
+# # # # # # #

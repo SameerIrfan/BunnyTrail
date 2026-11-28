@@ -1,0 +1,13 @@
+id: 1-50
+name: Breezy Glade
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . . 1 1 . #
+R . a . B B #
+# O . 2 2 2 #
+# # # # # D #
+# . . ~ # . C
+# . . . . B #
+# # # # # # #

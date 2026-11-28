@@ -1,0 +1,13 @@
+id: 5-47
+name: Icicle Rink
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . O . . . #
+# . . . . . #
+# . . . . . #
+# ~ # # # # #
+# I I B B . C
+# 1 1 B . . #
+# # # # # # #

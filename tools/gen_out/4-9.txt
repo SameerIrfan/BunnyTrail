@@ -1,0 +1,12 @@
+id: 4-9
+name: Harvest Breeze
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+R . 4 4 4 . #
+# . A 2 2 . #
+# # # ~ # # #
+# . 1 1 # . #
+# B . . 3 3 C
+# # # # # # #

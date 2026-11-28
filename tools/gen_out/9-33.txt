@@ -1,0 +1,12 @@
+id: 9-33
+name: Caramel Corner
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . . # . . #
+# . . ~ 1 I #
+# . # # 1 H #
+# P . # . . C
+# B . # A # #
+# # # # # # #

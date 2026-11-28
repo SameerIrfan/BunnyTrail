@@ -1,0 +1,13 @@
+id: 8-46
+name: Firefly Meadow
+optimal: 16
+par: 21
+grid:
+# # # # # # #
+# . . . # T #
+# # . . # . C
+# . 1 # ~ . #
+R . 1 P # A #
+# B 1 . # . #
+# . # P ~ A #
+# # # # # # #

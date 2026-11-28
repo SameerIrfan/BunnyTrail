@@ -1,0 +1,13 @@
+id: 4-41
+name: Rustle Orchard
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . 1 a . . #
+# A 1 4 . # #
+# A . 4 B . #
+# # # # D # #
+# . . 2 2 . C
+# 3 3 . . . #
+# # # # # # #

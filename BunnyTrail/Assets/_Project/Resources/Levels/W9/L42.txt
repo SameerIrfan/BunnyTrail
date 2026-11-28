@@ -1,0 +1,12 @@
+id: 9-42
+name: Jelly Party
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# I a # I . #
+# # 1 1 P . #
+R . P a # . #
+# X # # # # #
+# . P . P . C
+# # # # # # #

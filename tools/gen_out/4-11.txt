@@ -1,0 +1,12 @@
+id: 4-11
+name: Crunchy Hill
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . . . . . #
+R . . A A . #
+# # # K # # #
+# T 2 2 . . #
+# . . 1 1 1 C
+# # # # # # #

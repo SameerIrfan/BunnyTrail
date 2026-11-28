@@ -1,0 +1,12 @@
+id: 10-22
+name: Crown Gate
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . # . B . #
+# B 2 2 2 a #
+# D X # # # #
+# . 1 V ~ A #
+# . 1 B # . C
+# # # # # # #

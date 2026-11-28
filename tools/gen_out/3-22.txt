@@ -1,0 +1,13 @@
+id: 3-22
+name: Fairy Hollow
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . 2 2 . B #
+# . b 4 a b #
+R . . 4 . P #
+# # # # D E #
+# . 1 1 1 3 C
+# # . . . 3 #
+# # # # # # #

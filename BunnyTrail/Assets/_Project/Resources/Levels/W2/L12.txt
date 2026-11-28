@@ -1,0 +1,12 @@
+id: 2-12
+name: Thistle Thicket
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# A . . . . #
+R . . # T # #
+# . . # 2 . #
+# # T # 2 . #
+# . . A 1 1 C
+# # # # # # #

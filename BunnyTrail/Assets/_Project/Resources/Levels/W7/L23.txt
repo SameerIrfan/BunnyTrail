@@ -1,0 +1,13 @@
+id: 7-23
+name: Driftwood Bay
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . # B 2 2 C
+# . # B . . #
+# B # 1 1 I #
+R . # . . . #
+# I # . . . #
+# . ~ . . . #
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 5-37
+name: Polar Slide
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . . # . . #
+# . # # . 2 C
+# I 1 ~ . 2 #
+R . 1 # O . #
+# . . # B I #
+# # # # # # #

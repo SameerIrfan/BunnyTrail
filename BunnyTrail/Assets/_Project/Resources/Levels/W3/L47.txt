@@ -1,0 +1,13 @@
+id: 3-47
+name: Spotted Hollow
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . 4 4 . . #
+# a . 1 1 1 #
+# # D # # # #
+# . 2 2 2 . #
+# 3 3 . # . #
+# B . . B . C
+# # # # # # #

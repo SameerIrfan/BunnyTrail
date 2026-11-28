@@ -1,0 +1,12 @@
+id: 2-1
+name: Mossy Boulders
+tutorial: forest,pushrock
+optimal: 4
+par: 6
+grid:
+# # # # # #
+# . . # . #
+R . H . . #
+# . # . # #
+# V . 1 1 C
+# # # # # #

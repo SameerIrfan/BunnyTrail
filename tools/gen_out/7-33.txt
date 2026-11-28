@@ -1,0 +1,12 @@
+id: 7-33
+name: Lagoon Inlet
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . # . I . #
+# B B B B . #
+# # # # # ~ #
+# . . . ~ . C
+# . . 1 1 . #
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 7-42
+name: Driftwood Beach
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . . 1 ~ I #
+R 2 . 1 # B #
+# 2 . . # . #
+# . . . # . C
+# B . . # B #
+# . . . # . #
+# # # # # # #

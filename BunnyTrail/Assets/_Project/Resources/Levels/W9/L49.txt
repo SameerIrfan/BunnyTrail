@@ -1,0 +1,13 @@
+id: 9-49
+name: Caramel Party
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# P . V . I #
+# . a . # . #
+R . V A 2 2 #
+# # # # # X #
+# . . 1 1 . C
+# . . . . . #
+# # # # # # #

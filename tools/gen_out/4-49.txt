@@ -1,0 +1,13 @@
+id: 4-49
+name: Maple Path
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . # . # a #
+R . . # A . #
+# # D # # X #
+# . A 2 2 2 #
+# 3 3 B . . #
+# . . A 1 1 C
+# # # # # # #

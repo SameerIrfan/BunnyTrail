@@ -1,0 +1,13 @@
+id: 1-20
+name: The Great Escape
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# O 2 . . . #
+R . 2 . a . #
+# B 4 4 4 1 #
+# . . . . 1 #
+# ~ # X # # #
+# . B . 3 3 C
+# # # # # # #

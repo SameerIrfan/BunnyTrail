@@ -1,0 +1,12 @@
+id: 7-35
+name: Tidal Dunes
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R . B 1 . . #
+# . . 1 . B #
+# # B I # ~ #
+# # # ~ # ~ #
+# . . . . . C
+# # # # # # #

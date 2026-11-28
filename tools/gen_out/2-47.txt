@@ -1,0 +1,13 @@
+id: 2-47
+name: Bramble Trail
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# a . . # A #
+R . # . . . #
+# D # # # # #
+# 1 1 H A # #
+# . . P . . #
+# . B . H . C
+# # # # # # #

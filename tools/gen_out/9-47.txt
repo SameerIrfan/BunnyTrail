@@ -1,0 +1,13 @@
+id: 9-47
+name: Marshmallow Hill
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# . a # . . #
+# . . # I . #
+R . H D B . #
+# ~ . # V I #
+# . . D 1 1 C
+# . A # . . #
+# # # # # # #

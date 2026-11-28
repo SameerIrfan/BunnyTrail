@@ -1,0 +1,13 @@
+id: 9-28
+name: Toffee Patch
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . a a . . #
+# . . . I P #
+# # # X # # #
+# A 2 2 . . #
+# H . H 1 1 C
+# . . . . . #
+# # # # # # #

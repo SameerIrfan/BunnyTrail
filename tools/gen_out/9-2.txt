@@ -1,0 +1,13 @@
+id: 9-2
+name: Lollipop Twist
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . . . . A #
+R . . . a . #
+# # D # # # #
+# 1 1 . . . #
+# # V # . . C
+# . . I P I #
+# # # # # # #

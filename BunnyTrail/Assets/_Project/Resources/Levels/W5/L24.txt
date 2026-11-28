@@ -1,0 +1,12 @@
+id: 5-24
+name: Polar Glide
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R . . . . B #
+# . . . a . #
+# D # # # # #
+# . I I I . #
+# . B . 1 1 C
+# # # # # # #

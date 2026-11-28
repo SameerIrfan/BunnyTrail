@@ -1,0 +1,12 @@
+id: 9-48
+name: Sugar Patch
+optimal: 16
+par: 21
+grid:
+# # # # # # #
+R . . . . . #
+# P . . . a #
+# D ~ # # # #
+# 1 1 I . . C
+# A A I B . #
+# # # # # # #

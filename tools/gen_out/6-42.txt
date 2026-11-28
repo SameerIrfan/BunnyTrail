@@ -1,0 +1,13 @@
+id: 6-42
+name: Spring Swing
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . H B X . #
+# . # B # # #
+# 2 1 1 # . #
+# 2 . H D . C
+# . a . # . #
+# . . a # . #
+# # # # # # #

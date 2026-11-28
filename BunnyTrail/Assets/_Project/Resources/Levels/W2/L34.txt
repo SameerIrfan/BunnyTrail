@@ -1,0 +1,12 @@
+id: 2-34
+name: Bramble Nook
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . # A H P #
+# . . V V a #
+R . . . 1 1 #
+# # # # D # #
+# . . # . . C
+# # # # # # #

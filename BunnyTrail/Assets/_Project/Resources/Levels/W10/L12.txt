@@ -1,0 +1,12 @@
+id: 10-12
+name: Royal Feast
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . . a B . #
+# . B B H . #
+# # # # # D #
+# . . ~ # A #
+# B . 1 1 1 C
+# # # # # # #

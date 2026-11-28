@@ -1,0 +1,12 @@
+id: 7-13
+name: Lagoon Shore
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . # . . . #
+R . B B B . #
+# B . 1 1 1 #
+# # # ~ ~ # #
+# . . . I . C
+# # # # # # #

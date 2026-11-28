@@ -1,0 +1,12 @@
+id: 6-41
+name: Spring Arbor
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# B . b a . #
+R . 2 2 . b #
+# D # # # E #
+# H . . B . C
+# . 1 1 B . #
+# # # # # # #

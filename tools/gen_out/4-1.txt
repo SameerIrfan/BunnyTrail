@@ -1,0 +1,12 @@
+id: 4-1
+name: Golden Stack
+tutorial: autumn
+optimal: 5
+par: 7
+grid:
+# # # # # # #
+R . 1 1 a . #
+# 2 2 2 . . #
+# K D # # # #
+# T . . A . C
+# # # # # # #

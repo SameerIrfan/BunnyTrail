@@ -1,0 +1,12 @@
+id: 8-29
+name: Dreamy Garden
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# . . T . . #
+R 3 # . B # #
+# 3 . 2 2 2 #
+# A P . . # #
+# 1 1 . . . C
+# # # # # # #

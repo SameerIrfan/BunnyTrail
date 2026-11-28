@@ -1,0 +1,12 @@
+id: 10-49
+name: Golden Feast
+optimal: 17
+par: 23
+grid:
+# # # # # # #
+# . V . . . #
+R . a a . . #
+# ~ # # # X #
+# V B 1 1 . #
+# 2 2 A 3 3 C
+# # # # # # #

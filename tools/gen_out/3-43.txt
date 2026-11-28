@@ -1,0 +1,12 @@
+id: 3-43
+name: Violet Circle
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# P . 3 3 . #
+# . . . 1 a #
+R . . . 1 . #
+# # # D D # #
+# . B P 2 2 C
+# # # # # # #

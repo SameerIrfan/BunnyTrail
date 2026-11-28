@@ -1,0 +1,11 @@
+id: 2-5
+name: Double Trouble
+optimal: 5
+par: 7
+grid:
+# # # # # # #
+# . A . # . #
+R 1 . . T . #
+# 1 . . # . #
+# B . . T . C
+# # # # # # #

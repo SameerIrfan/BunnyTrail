@@ -1,0 +1,12 @@
+id: 5-35
+name: Chilly Slide
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . B I . . #
+R . 1 1 . a #
+# # D # # ~ #
+# . . # . 2 C
+# # . . B 2 #
+# # # # # # #

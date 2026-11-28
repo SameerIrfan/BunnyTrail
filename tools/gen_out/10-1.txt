@@ -1,0 +1,14 @@
+id: 10-1
+name: Grand Feast
+tutorial: kingdom
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# . # . . a #
+# . . # . B #
+# . . . ~ . #
+R . . 2 2 B #
+# # # D # # #
+# . B . 1 1 C
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 9-30
+name: Gumdrop Street
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R 2 a . . a #
+# 2 . . . . #
+# ~ D # # # #
+# I P . . . #
+# 1 1 . B . #
+# . . . . . C
+# # # # # # #

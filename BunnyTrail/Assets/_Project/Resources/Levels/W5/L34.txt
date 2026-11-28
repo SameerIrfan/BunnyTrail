@@ -1,0 +1,12 @@
+id: 5-34
+name: Glacier Trail
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# a . . . I #
+# . # I . # #
+# O # . # . #
+R . # . 1 1 C
+# B D . B I #
+# # # # # # #

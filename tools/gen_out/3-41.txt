@@ -1,0 +1,12 @@
+id: 3-41
+name: Fairy Cap
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# b # . . . #
+R . Y 1 1 B #
+# b # B B . #
+# B # . . # #
+# a X P 2 2 C
+# # # # # # #

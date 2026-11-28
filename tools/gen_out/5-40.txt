@@ -1,0 +1,12 @@
+id: 5-40
+name: Crystal Hills
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# B . . ~ I #
+R . . . ~ B #
+# . . . ~ I #
+# . . . ~ 1 C
+# . . . ~ 1 #
+# # # # # # #

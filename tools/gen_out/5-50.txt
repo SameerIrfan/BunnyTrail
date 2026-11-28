@@ -1,0 +1,13 @@
+id: 5-50
+name: Sparkle Trail
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . # . . . #
+# . # I I B #
+# . D 1 1 . C
+R . . . . O #
+# a # . . . #
+# . # . . . #
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 8-15
+name: Lantern Lane
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . 1 # . . #
+R . 1 X B . #
+# . a # 2 B #
+# # A # 2 3 C
+# . . # . 3 #
+# # # # # # #

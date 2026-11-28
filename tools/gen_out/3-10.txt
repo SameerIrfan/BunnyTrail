@@ -1,0 +1,12 @@
+id: 3-10
+name: Fairy Patch
+optimal: 5
+par: 7
+grid:
+# # # # # # #
+R . B D 2 . #
+# . . # 2 . #
+# . . # . . #
+# . a # . 1 C
+# . . # . 1 #
+# # # # # # #

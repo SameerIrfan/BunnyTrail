@@ -1,0 +1,12 @@
+id: 4-44
+name: Russet Breeze
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# 2 T B . . #
+R 2 . a . . #
+# 2 . 1 1 . #
+# D # # K # #
+# A B . . . C
+# # # # # # #

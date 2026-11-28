@@ -1,0 +1,13 @@
+id: 2-29
+name: Badger Grove
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . . a . A #
+R . . . . . #
+# X X # # # #
+# . . . 1 1 C
+# V . . 2 2 #
+# . . H . V #
+# # # # # # #

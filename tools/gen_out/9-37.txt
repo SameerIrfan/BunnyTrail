@@ -1,0 +1,12 @@
+id: 9-37
+name: Cupcake Path
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . . . D . #
+# # 1 . # . #
+# H 1 . # I #
+# B a P X ~ #
+R . H I # . C
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 10-47
+name: Carrot Square
+optimal: 18
+par: 24
+grid:
+# # # # # # #
+# . . # 1 1 #
+R . a D 2 2 C
+# a . # B A #
+# . B # B B #
+# . . # . . #
+# . . ~ . . #
+# # # # # # #

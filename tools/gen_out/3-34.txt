@@ -1,0 +1,12 @@
+id: 3-34
+name: Spotted Grotto
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . 2 a . a #
+R . 2 . . B #
+# b 4 4 P . #
+# # # # D E #
+# . 3 3 1 1 C
+# # # # # # #

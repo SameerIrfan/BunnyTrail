@@ -1,0 +1,13 @@
+id: 6-1
+name: Honey Arbor
+tutorial: orchard
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+R . 1 # . . #
+# . 1 ~ B . #
+# # V ~ . . #
+# . B # . . C
+# # B ~ . . #
+# # # # # # #

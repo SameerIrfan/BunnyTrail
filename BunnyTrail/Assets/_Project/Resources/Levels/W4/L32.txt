@@ -1,0 +1,12 @@
+id: 4-32
+name: Rustle Barn
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . # 4 4 . #
+# . # . T A #
+# 1 # B 2 2 #
+# 1 K 3 . . C
+R . # 3 . . #
+# # # # # # #

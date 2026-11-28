@@ -1,0 +1,13 @@
+id: 3-8
+name: Toadstool Steps
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# . . . . . #
+# . . a . . #
+R . . . B . #
+# # X # # # #
+# . B P B . C
+# . . 1 1 1 #
+# # # # # # #

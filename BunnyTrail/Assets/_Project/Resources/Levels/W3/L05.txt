@@ -1,0 +1,11 @@
+id: 3-5
+name: Glowcap Circle
+optimal: 4
+par: 6
+grid:
+# # # # # # #
+# . . . . . #
+# B . 1 1 1 C
+R 2 . . . . #
+# 2 . . . . #
+# # # # # # #

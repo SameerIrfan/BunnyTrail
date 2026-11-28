@@ -1,0 +1,13 @@
+id: 7-2
+name: Starfish Cove
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+R . a B . . #
+# . ~ 1 1 . #
+# # # # ~ X #
+# 2 . 3 3 . #
+# 2 . B ~ . #
+# B . . # . C
+# # # # # # #

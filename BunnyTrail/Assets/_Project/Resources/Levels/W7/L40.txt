@@ -1,0 +1,13 @@
+id: 7-40
+name: Driftwood Reef
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# a . # . . #
+# . . # # . #
+# # . X B 1 #
+R . . # . 1 #
+# B B # . . #
+# . . ~ 2 2 C
+# # # # # # #

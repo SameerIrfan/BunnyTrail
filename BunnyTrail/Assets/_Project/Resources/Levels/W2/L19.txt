@@ -1,0 +1,13 @@
+id: 2-19
+name: Thorny Crossroads
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . . . . A #
+R 1 . . . A #
+# 1 . B a 2 #
+# . . T P 2 #
+# # D # # B #
+# . . . T . C
+# # # # # # #

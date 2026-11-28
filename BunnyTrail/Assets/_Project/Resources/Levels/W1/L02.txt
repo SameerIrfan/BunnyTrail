@@ -1,0 +1,11 @@
+id: 1-2
+name: Two Logs
+tutorial: orientation
+optimal: 2
+par: 4
+grid:
+# # . # . #
+# # 1 # 2 #
+R . 1 . 2 C
+# # . # . #
+# # # # # #

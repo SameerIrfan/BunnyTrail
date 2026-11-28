@@ -1,0 +1,12 @@
+id: 1-15
+name: Lily Pond
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+# . . B . . #
+R . . . ~ . #
+# . . 1 ~ . #
+# . a 1 # ~ #
+# # # B B D C
+# # # # # # #

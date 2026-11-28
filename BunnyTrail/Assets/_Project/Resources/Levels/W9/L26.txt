@@ -1,0 +1,13 @@
+id: 9-26
+name: Gumdrop Twist
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# . ~ I B V #
+R . . P # . #
+# . . . . . #
+# . . . . . #
+# # # ~ # # #
+# # . P P . C
+# # # # # # #

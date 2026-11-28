@@ -1,0 +1,12 @@
+id: 5-29
+name: Sparkle Peak
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . B # . . C
+# . . # ~ . #
+# ~ . # I 1 #
+# a . D I 1 #
+R . . # . B #
+# # # # # # #

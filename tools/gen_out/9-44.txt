@@ -1,0 +1,13 @@
+id: 9-44
+name: Sprinkle Twist
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# . 3 3 # . #
+# B . . # . C
+# . 2 2 # . #
+R . . 1 ~ H #
+# H A 1 ~ . #
+# . . . # . #
+# # # # # # #

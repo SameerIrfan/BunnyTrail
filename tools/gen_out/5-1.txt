@@ -1,0 +1,12 @@
+id: 5-1
+name: Snowy Drift
+tutorial: frozen
+optimal: 5
+par: 7
+grid:
+# # # # # # #
+# . . . . . #
+R . . . . # #
+# # ~ # # ~ #
+# . I B B . C
+# # # # # # #

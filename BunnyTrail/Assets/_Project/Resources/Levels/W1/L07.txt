@@ -1,0 +1,12 @@
+id: 1-7
+name: The Little Bridge
+tutorial: gap
+optimal: 3
+par: 5
+grid:
+# # # # # # #
+# . . # . . #
+R 1 . ~ . . C
+# 1 . # B . #
+# . . # . . #
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 3-38
+name: Velvet Steps
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# 1 1 1 . . #
+# # 2 . B # #
+R . 2 a . . #
+# X X # # # #
+# P B . B . C
+# # # # # # #

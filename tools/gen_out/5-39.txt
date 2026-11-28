@@ -1,0 +1,12 @@
+id: 5-39
+name: Winter Path
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# . . . . B #
+# . . 2 . . #
+R . . 2 . I #
+# # # ~ # # #
+# I . I 1 1 C
+# # # # # # #

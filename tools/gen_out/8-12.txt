@@ -1,0 +1,13 @@
+id: 8-12
+name: Midnight Dell
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . a . . . #
+R . T . . . #
+# . . . . . #
+# # # D # K #
+# A . 1 1 P #
+# . . . T . C
+# # # # # # #

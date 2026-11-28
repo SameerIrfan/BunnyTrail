@@ -1,0 +1,13 @@
+id: 5-11
+name: Winter Trail
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . . B . . #
+R . . a . . #
+# ~ # D # # #
+# 1 . . . . #
+# 1 . . . B #
+# I I . . . C
+# # # # # # #

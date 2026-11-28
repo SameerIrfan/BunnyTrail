@@ -1,0 +1,12 @@
+id: 8-37
+name: Midnight Nook
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . A 2 2 2 #
+# 1 1 A B a #
+# # X # # D #
+# T . A . . #
+# . . # . . C
+# # # # # # #

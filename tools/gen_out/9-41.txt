@@ -1,0 +1,12 @@
+id: 9-41
+name: Lollipop Swirl
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# . # . . . #
+# P 1 1 B . #
+R . P H . # #
+# ~ # # # # #
+# A I . . . C
+# # # # # # #

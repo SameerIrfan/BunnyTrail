@@ -1,0 +1,12 @@
+id: 3-16
+name: Button Spores
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# P 1 . B . #
+# B 1 . . . #
+R . a P . . #
+# # # D # X #
+# . . . . . C
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 5-21
+name: Glacier Drift
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . # . . . C
+# . # . . . #
+# I ~ I . . #
+# I # . # I #
+R . ~ O B . #
+# . # . . . #
+# # # # # # #

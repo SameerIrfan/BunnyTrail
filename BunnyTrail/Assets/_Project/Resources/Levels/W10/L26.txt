@@ -1,0 +1,12 @@
+id: 10-26
+name: Grand Keep
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . V 3 3 B #
+R . a A a . #
+# . B 2 2 . #
+# # # # # D #
+# . . 1 1 . C
+# # # # # # #

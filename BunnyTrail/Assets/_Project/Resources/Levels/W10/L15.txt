@@ -1,0 +1,13 @@
+id: 10-15
+name: Royal Court
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# B . D B . #
+R . . # B . #
+# . ~ # P # #
+# . . # . . C
+# H . # . . #
+# a . # . . #
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 3-30
+name: Puffball Hollow
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# . . . # . #
+# b 3 1 D . #
+R . 3 1 E 2 #
+# a 3 1 # 2 #
+# . b . # . C
+# . P . # . #
+# # # # # # #

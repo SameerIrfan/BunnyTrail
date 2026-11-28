@@ -1,0 +1,12 @@
+id: 2-43
+name: Firefly Nook
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# B B . # . #
+# . P B . . #
+# A 2 2 # . C
+R 1 . . . # #
+# 1 . . . . #
+# # # # # # #

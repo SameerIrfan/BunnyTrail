@@ -1,0 +1,12 @@
+id: 9-36
+name: Gumdrop Patch
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# a 2 2 . . #
+R . 1 . A . #
+# . 1 . . . #
+# ~ D # # # #
+# . V A B . C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 1-10
+name: Sunny Shortcut
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+R . . . 1 . #
+# . . . 1 . #
+# . . # B B #
+# . . . 2 2 #
+# . . . O . C
+# # # # # # #

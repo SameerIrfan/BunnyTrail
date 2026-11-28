@@ -1,0 +1,13 @@
+id: 3-9
+name: Truffle Ring
+optimal: 8
+par: 11
+grid:
+# # # # # #
+# . 3 . a #
+# B 3 . . #
+R . . . . #
+# # # D D #
+# . P 2 2 #
+# . 1 1 1 C
+# # # # # #

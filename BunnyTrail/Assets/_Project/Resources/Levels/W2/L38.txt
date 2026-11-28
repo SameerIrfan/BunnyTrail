@@ -1,0 +1,12 @@
+id: 2-38
+name: Owl Roots
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . a . . A #
+# a 1 1 1 A #
+# # K # # X #
+# . 2 2 . . C
+# . . B . B #
+# # # # # # #

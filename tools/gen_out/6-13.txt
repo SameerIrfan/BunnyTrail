@@ -1,0 +1,13 @@
+id: 6-13
+name: Honey Swing
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R 1 . . . . #
+# 1 . . . # #
+# 1 B B # . #
+# . a V . . #
+# # X X # # #
+# # . B H . C
+# # # # # # #

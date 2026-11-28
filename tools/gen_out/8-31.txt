@@ -1,0 +1,13 @@
+id: 8-31
+name: Dreamy Lane
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . # . . . C
+# a ~ 2 2 P #
+R . # 1 . . #
+# . # 1 # T #
+# . # 1 A . #
+# . X B B . #
+# # # # # # #

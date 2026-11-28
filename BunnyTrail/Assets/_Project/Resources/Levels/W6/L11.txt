@@ -1,0 +1,13 @@
+id: 6-11
+name: Blossom Gate
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# 1 1 . D V #
+R . a B D B #
+# . . a # . C
+# . . . # . #
+# . . V # . #
+# . . . # . #
+# # # # # # #

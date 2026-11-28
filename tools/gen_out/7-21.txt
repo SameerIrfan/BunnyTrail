@@ -1,0 +1,12 @@
+id: 7-21
+name: Salty Cove
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R . . . . . #
+# B . . . . #
+# B B . . . #
+# ~ # # # # #
+# B . B . . C
+# # # # # # #

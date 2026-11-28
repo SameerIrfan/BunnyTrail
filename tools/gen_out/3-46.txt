@@ -1,0 +1,13 @@
+id: 3-46
+name: Glowcap Steps
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . B 2 . a #
+# . . 2 3 . #
+# a 1 1 3 # #
+# # D # # # #
+# . B . 4 4 C
+# . . . . . #
+# # # # # # #

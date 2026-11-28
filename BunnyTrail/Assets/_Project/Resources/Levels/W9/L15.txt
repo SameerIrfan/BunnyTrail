@@ -1,0 +1,12 @@
+id: 9-15
+name: Cupcake Twist
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . . # . . C
+R . . # . . #
+# A . # . . #
+# . B # . A #
+# . V ~ V . #
+# # # # # # #

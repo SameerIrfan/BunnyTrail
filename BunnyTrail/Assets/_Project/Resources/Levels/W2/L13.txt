@@ -1,0 +1,12 @@
+id: 2-13
+name: Gatekeeper
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . . . . B #
+R . . a 1 . #
+# 2 2 . 1 b #
+# # D # # E #
+# . . B P . C
+# # # # # # #

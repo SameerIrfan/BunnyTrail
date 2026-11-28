@@ -1,0 +1,12 @@
+id: 4-42
+name: Chestnut Lane
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . . . # . #
+# . 1 1 ~ . #
+# . A 2 # A #
+# # . 2 # . #
+# B A . # . C
+# # # # # # #

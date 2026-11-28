@@ -1,0 +1,12 @@
+id: 2-10
+name: Forest Stream
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# . . . . . #
+R . . . . . #
+# . B . A . #
+# ~ ~ T ~ ~ #
+# B 1 1 2 2 C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 7-46
+name: Sunny Beach
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+R . 3 3 I . #
+# a . 1 1 . #
+# # D # # # #
+# . 2 2 2 B #
+# B . . I . C
+# # # # # # #

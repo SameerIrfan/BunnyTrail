@@ -1,0 +1,12 @@
+id: 4-10
+name: Harvest Barn
+optimal: 6
+par: 8
+grid:
+# # # # # #
+R . . A . #
+# . . . . #
+# A A 1 1 #
+# # # K # #
+# . . . . C
+# # # # # #

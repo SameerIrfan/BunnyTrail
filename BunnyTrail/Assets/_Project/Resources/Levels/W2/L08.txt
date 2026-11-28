@@ -1,0 +1,12 @@
+id: 2-8
+name: Bramble Button
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+# . . B . . #
+R . . T . . #
+# . a . . . #
+# # # # X # #
+# . . A 1 1 C
+# # # # # # #

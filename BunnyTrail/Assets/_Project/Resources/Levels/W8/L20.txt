@@ -1,0 +1,12 @@
+id: 8-20
+name: Firefly Lane
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . . A . a #
+# 3 3 . A . #
+R . . 1 1 A #
+# # # # D # #
+# . . . 2 2 C
+# # # # # # #

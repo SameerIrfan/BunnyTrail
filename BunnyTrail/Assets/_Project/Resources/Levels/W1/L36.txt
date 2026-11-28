@@ -1,0 +1,12 @@
+id: 1-36
+name: Dandelion Corner
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R . . ~ . . #
+# 1 1 ~ . . #
+# B 2 ~ 3 4 C
+# B 2 ~ 3 4 #
+# . . ~ . . #
+# # # # # # #

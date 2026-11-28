@@ -1,0 +1,12 @@
+id: 5-36
+name: Winter Slide
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# B B I ~ . #
+R . . O a . #
+# # X # D # #
+# . I . . I #
+# . . . I . C
+# # # # # # #

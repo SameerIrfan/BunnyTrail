@@ -1,0 +1,13 @@
+id: 6-8
+name: Honey Grove
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R . H . B a #
+# a . . . . #
+# # # # D # #
+# . H 2 2 1 C
+# . . . . 1 #
+# . . . . . #
+# # # # # # #

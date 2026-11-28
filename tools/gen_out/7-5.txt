@@ -1,0 +1,11 @@
+id: 7-5
+name: Lagoon Bay
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+# 2 2 B 1 a #
+R . B . 1 . #
+# # D # ~ # #
+# . . . B . C
+# # # # # # #

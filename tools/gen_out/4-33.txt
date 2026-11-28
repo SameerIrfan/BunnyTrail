@@ -1,0 +1,13 @@
+id: 4-33
+name: Russet Hill
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . 3 3 3 . #
+# a . A a # #
+# # # # ~ D #
+# . # . . . #
+# . B 2 2 # #
+# . B B 1 1 C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 3-50
+name: Truffle Hollow
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R . 4 4 . . #
+# . . 1 1 a #
+# # # D # # #
+# B B 2 2 . #
+# . . 3 3 3 C
+# # # # # # #

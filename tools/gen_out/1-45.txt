@@ -1,0 +1,13 @@
+id: 1-45
+name: Clover Hedge
+optimal: 8
+par: 11
+grid:
+# # # # # #
+# . . ~ . #
+# . a # B #
+# . . # B #
+# . 2 # B #
+# . 2 X 1 C
+R . # # 1 #
+# # # # # #

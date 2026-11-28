@@ -1,0 +1,12 @@
+id: 4-18
+name: Maple Stack
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# # . . # . #
+# . # a # . C
+# . 2 2 ~ B #
+R 1 3 . D B #
+# 1 3 . # . #
+# # # # # # #

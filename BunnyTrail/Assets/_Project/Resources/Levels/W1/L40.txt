@@ -1,0 +1,13 @@
+id: 1-40
+name: Buttercup Patch
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# . # . . . #
+R . # . . # #
+# B # . . # #
+# . # 1 . . #
+# . # 1 O B #
+# . ~ . O . C
+# # # # # # #

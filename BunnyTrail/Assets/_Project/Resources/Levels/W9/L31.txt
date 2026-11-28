@@ -1,0 +1,13 @@
+id: 9-31
+name: Sugar Garden
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . # . . . #
+# A # . . . #
+R . # . 2 2 C
+# . # . . H #
+# P # . 1 . #
+# P K . 1 A #
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 7-30
+name: Coral Cove
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# B . . . a #
+R . I . . . #
+# . I 1 1 . #
+# . . . I # #
+# # # # ~ D #
+# . . # I . C
+# # # # # # #

@@ -1,0 +1,8 @@
+id: s2
+name: Sample bridge plate gate
+grid:
+# # # # # #
+# B # # # #
+R . ~ . D C
+# # # a . #
+# # # B . #

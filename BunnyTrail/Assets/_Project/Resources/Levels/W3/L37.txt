@@ -1,0 +1,13 @@
+id: 3-37
+name: Violet Grotto
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . a . . . #
+R . . B . . #
+# . . . . # #
+# D D # # # #
+# . 2 2 B . #
+# B . 1 1 . C
+# # # # # # #

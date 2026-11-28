@@ -1,0 +1,12 @@
+id: 10-19
+name: Noble Garden
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+# B A I ~ . C
+R 2 A 1 # . #
+# 2 ~ 1 # . #
+# 2 . 1 # . #
+# . . . # . #
+# # # # # # #

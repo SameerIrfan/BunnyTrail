@@ -1,0 +1,12 @@
+id: 9-40
+name: Toffee Hill
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . . . # . #
+# A A H # . #
+# V . 1 # V #
+# 2 2 1 X . C
+# a . . # . #
+# # # # # # #

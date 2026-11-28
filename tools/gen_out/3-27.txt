@@ -1,0 +1,13 @@
+id: 3-27
+name: Glowcap Garden
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# . . . . . #
+# 2 2 2 a . #
+R . B . . a #
+# D # D # # #
+# . B . # # #
+# B . B 1 1 C
+# # # # # # #

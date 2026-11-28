@@ -1,0 +1,12 @@
+id: 5-25
+name: Icicle Peak
+optimal: 8
+par: 11
+grid:
+# # # # # # #
+# I B # . a #
+R . 1 . . . #
+# I 1 . I . #
+# # # # ~ X #
+# . . . # . C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 5-7
+name: Snowy Pond
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+R . . ~ B . #
+# . I ~ 1 1 #
+# . I ~ # B #
+# . B # . . C
+# . . # # . #
+# # # # # # #

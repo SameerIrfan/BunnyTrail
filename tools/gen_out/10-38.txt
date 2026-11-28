@@ -1,0 +1,12 @@
+id: 10-38
+name: Throne Road
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+R . . . I . #
+# b 2 2 3 . #
+# V . a 3 . #
+# D # # E # #
+# I I 1 1 1 C
+# # # # # # #

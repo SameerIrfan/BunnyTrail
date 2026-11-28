@@ -1,0 +1,12 @@
+id: 7-9
+name: Lagoon Beach
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# a B . . . #
+# # 1 1 . ~ #
+R . . B . . #
+# # D # # # #
+# I B B . . C
+# # # # # # #

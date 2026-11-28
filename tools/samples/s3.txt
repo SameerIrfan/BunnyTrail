@@ -1,0 +1,7 @@
+id: s3
+name: Sample acorn
+grid:
+# # # # #
+# A . # #
+R . T . C
+# # # # #

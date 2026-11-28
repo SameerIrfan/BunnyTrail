@@ -1,0 +1,12 @@
+id: 8-3
+name: Moonlit Lullaby
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+# A . 2 2 2 #
+# . . a 3 . #
+R . 4 4 3 . #
+# D # X # # #
+# . . P 1 1 C
+# # # # # # #

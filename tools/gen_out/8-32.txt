@@ -1,0 +1,13 @@
+id: 8-32
+name: Lantern Glade
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . T . . . #
+# . # . 1 T #
+# # . . 1 a #
+R . T A 1 . #
+# # # # X # #
+# . B . . . C
+# # # # # # #

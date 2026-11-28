@@ -1,0 +1,13 @@
+id: 6-2
+name: Bee Orchard
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# B . . a . #
+R . B . . a #
+# D # # X # #
+# . . . V . #
+# . 2 2 1 1 C
+# . . . . . #
+# # # # # # #

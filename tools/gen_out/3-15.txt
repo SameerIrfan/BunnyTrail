@@ -1,0 +1,12 @@
+id: 3-15
+name: Glowcap Hollow
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+# . . . 4 4 #
+# . . . a 1 #
+R . . B . 1 #
+# # # # # D #
+# . 3 3 2 2 C
+# # # # # # #

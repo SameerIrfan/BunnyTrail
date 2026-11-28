@@ -1,0 +1,12 @@
+id: 5-45
+name: Frosty Path
+optimal: 10
+par: 13
+grid:
+# # # # # # #
+R . I ~ . . #
+# . O I 1 a #
+# . . . 1 . #
+# # # D # # #
+# . . . B . C
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 3-39
+name: Truffle Steps
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . . . . . #
+# 3 3 B 1 a #
+# 2 B . 1 . #
+# 2 . . B . #
+# D # # # # #
+# . . B . . C
+# # # # # # #

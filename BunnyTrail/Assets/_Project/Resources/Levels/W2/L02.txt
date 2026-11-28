@@ -1,0 +1,12 @@
+id: 2-2
+name: Rolling Stones
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+# . . # . . #
+R . 1 1 P # #
+# # P # . . #
+# . . H # . #
+# . # . . . C
+# # # # # # #

@@ -1,0 +1,12 @@
+id: 9-27
+name: Fudge Street
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . I # . . #
+# . A # . . #
+# a I # . . #
+# . V # . . #
+# . A X I . C
+# # # # # # #

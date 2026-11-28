@@ -1,0 +1,12 @@
+id: 3-45
+name: Velvet Spores
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+R . 2 2 . B #
+# . a . . . #
+# a 3 3 b . #
+# E # # D # #
+# . . B 1 1 C
+# # # # # # #

@@ -1,0 +1,13 @@
+id: 9-21
+name: Cupcake Garden
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# . . a # . C
+# B . A # . #
+# P 3 3 # . #
+# . # . # . #
+# . 2 2 D . #
+R . 1 1 ~ . #
+# # # # # # #

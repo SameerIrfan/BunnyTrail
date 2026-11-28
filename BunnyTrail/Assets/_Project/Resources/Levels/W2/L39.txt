@@ -1,0 +1,12 @@
+id: 2-39
+name: Bramble Grove
+optimal: 13
+par: 17
+grid:
+# # # # # # #
+R . . 1 1 a #
+# . . P . . #
+# # X K # # #
+# A 2 2 H . C
+# . . V . A #
+# # # # # # #

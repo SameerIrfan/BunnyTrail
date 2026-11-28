@@ -1,0 +1,12 @@
+id: 10-2
+name: Grand Road
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R . . a . a #
+# . . . B . #
+# # # ~ X # #
+# . . . 3 3 #
+# A 2 2 1 1 C
+# # # # # # #

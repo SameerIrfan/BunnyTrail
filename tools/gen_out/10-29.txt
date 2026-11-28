@@ -1,0 +1,12 @@
+id: 10-29
+name: Banner Road
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . . 3 . . #
+# . a 3 2 I #
+# 1 1 A 2 B #
+# D # # # D #
+# . . . B . C
+# # # # # # #

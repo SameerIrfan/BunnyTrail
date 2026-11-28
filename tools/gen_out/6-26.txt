@@ -1,0 +1,13 @@
+id: 6-26
+name: Apple Swing
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+# a Y . . . #
+# b # H . . C
+# a # . B B #
+# B D 1 B . #
+R . # 1 . V #
+# . # 1 . . #
+# # # # # # #

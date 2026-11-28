@@ -1,0 +1,13 @@
+id: 7-26
+name: Driftwood Sandbar
+optimal: 12
+par: 16
+grid:
+# # # # # # #
+R . B . # . #
+# . . . # . #
+# B 1 1 # . #
+# B . . # . #
+# . 3 3 # . C
+# B 2 2 ~ . #
+# # # # # # #

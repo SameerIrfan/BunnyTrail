@@ -1,0 +1,13 @@
+id: 9-23
+name: Sprinkle Hill
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . # . # # #
+# . a V D . C
+# 1 1 V # . #
+# . . H # . #
+R . . . D I #
+# . . P # . #
+# # # # # # #

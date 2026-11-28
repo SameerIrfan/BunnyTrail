@@ -1,0 +1,12 @@
+id: 4-46
+name: Pumpkin Stack
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+R . # T 2 A #
+# . . a 2 . #
+# # . 1 1 B #
+# # X # # # #
+# . . . A . C
+# # # # # # #

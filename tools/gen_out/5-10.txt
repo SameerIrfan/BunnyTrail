@@ -1,0 +1,12 @@
+id: 5-10
+name: Crystal Cave
+optimal: 6
+par: 8
+grid:
+# # # # # #
+# # . . . #
+R . I B . #
+# # ~ # # #
+# . I I . #
+# . . 1 1 C
+# # # # # #

@@ -1,0 +1,12 @@
+id: 7-44
+name: Salty Rockpool
+optimal: 14
+par: 19
+grid:
+# # # # # # #
+# . . B . B #
+R . B 2 2 a #
+# # # # D # #
+# . . 1 1 1 C
+# . . . I ~ #
+# # # # # # #

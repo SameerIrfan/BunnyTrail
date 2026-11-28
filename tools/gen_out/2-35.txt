@@ -1,0 +1,12 @@
+id: 2-35
+name: Mossy Nook
+optimal: 9
+par: 12
+grid:
+# # # # # # #
+# . . D A . #
+# . a # B . #
+# H . # B . #
+R . . # . . #
+# B . D 1 1 C
+# # # # # # #

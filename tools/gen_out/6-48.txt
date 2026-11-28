@@ -1,0 +1,12 @@
+id: 6-48
+name: Plum Bough
+optimal: 15
+par: 20
+grid:
+# # # # # # #
+# 2 2 . a B #
+R . B B B V #
+# # # # # D #
+# . . . 1 1 C
+# . # . . # #
+# # # # # # #

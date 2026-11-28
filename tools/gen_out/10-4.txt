@@ -1,0 +1,12 @@
+id: 10-4
+name: Golden Gate
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+# . a b . . #
+# 2 2 . I a #
+R . b . B . #
+# D # # # E #
+# P 3 3 1 1 C
+# # # # # # #

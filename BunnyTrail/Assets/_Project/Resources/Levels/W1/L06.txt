@@ -1,0 +1,12 @@
+id: 1-6
+name: Stepping Stones
+tutorial: rock
+optimal: 4
+par: 6
+grid:
+# # # # # # #
+# . 1 1 1 3 #
+R . 2 O . 3 #
+# . 2 . . . #
+# O . . . . C
+# # # # # # #

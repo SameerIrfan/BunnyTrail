@@ -1,0 +1,11 @@
+id: 3-20
+name: Velvet Ring
+optimal: 6
+par: 8
+grid:
+# # # # # # #
+# . . # . . #
+R . 1 . . . #
+# . 1 B 2 2 C
+# B 1 . . . #
+# # # # # # #

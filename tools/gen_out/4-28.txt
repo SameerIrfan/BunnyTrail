@@ -1,0 +1,12 @@
+id: 4-28
+name: Harvest Orchard
+optimal: 11
+par: 15
+grid:
+# # # # # # #
+R . . 2 2 A #
+# A . B 3 3 #
+# . 1 1 a . #
+# # # # ~ D #
+# . . . # . C
+# # # # # # #
