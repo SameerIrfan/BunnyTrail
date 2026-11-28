@@ -26,6 +26,23 @@ namespace BunnyTrail
                 Close();
                 A.GoToMenu();
             }, "ic_home");
+            var entry = A.Game.Entry;
+            if (entry != null && !A.Progress.IsCompleted(entry))
+            {
+                var skip = UIKit.Button(Content, "yellow", "Watch: Skip Level", UIKit.Top, new Vector2(600, 160), new Vector2(0, -950), () =>
+                {
+                    A.Ads.ShowRewarded(Placements.Skip, () =>
+                    {
+                        Close();
+                        A.Progress.Skip(entry);
+                        Analytics.Log("level_skip", entry.Id);
+                        var next = A.Progress.Next(entry);
+                        if (next != null && A.Progress.IsUnlocked(next)) A.PlayLevel(next);
+                        else A.GoToWorlds();
+                    });
+                }, "ic_video", 54);
+                if (!A.Ads.RewardedReady(Placements.Skip)) UIKit.SetInteractable(skip, false);
+            }
             SettingsPopup.Toggles(Content, new Vector2(0, 190));
         }
     }
@@ -48,27 +65,28 @@ namespace BunnyTrail
             _entry = entry;
             _coins = coins;
             var A = App.I;
+            UIKit.Img(Content, Res.UI("victory_illustration"), UIKit.Top, new Vector2(660, 300), new Vector2(0, -251));
             for (int i = 0; i < 3; i++)
             {
-                float x = (i - 1) * 220;
-                float yy = i == 1 ? -250 : -290;
-                var empty = UIKit.Img(Content, Res.UI("star_empty"), UIKit.Top, new Vector2(i == 1 ? 230 : 190, i == 1 ? 230 : 190), new Vector2(x, yy));
+                float x = (i - 1) * 180;
+                float yy = i == 1 ? -462 : -482;
+                var empty = UIKit.Img(Content, Res.UI("star_empty"), UIKit.Top, new Vector2(i == 1 ? 171 : 152, i == 1 ? 171 : 152), new Vector2(x, yy));
                 _stars[i] = UIKit.Img(empty.transform, Res.UI("star"), UIKit.Center, empty.rectTransform.sizeDelta, Vector2.zero);
                 _stars[i].gameObject.SetActive(false);
             }
-            UIKit.Label(Content, "Level " + entry.Id + "  •  " + moves + (moves == 1 ? " move" : " moves"), 44, Palette.InkSoft, UIKit.Top, new Vector2(760, 70), new Vector2(0, -440), TextAnchor.MiddleCenter, false);
+            UIKit.Label(Content, "Level " + entry.Id + "  •  " + moves + (moves == 1 ? " move" : " moves"), 44, Palette.InkSoft, UIKit.Top, new Vector2(760, 70), new Vector2(0, -604), TextAnchor.MiddleCenter, false);
             string note = stars == 3 ? "Bunny-perfect! Fewest moves possible." :
                 stars == 2 ? "Great! Solve it in " + entry.Def.Optimal + " moves for 3 stars." :
                 "Yay! Try fewer moves (" + entry.Def.Par + " or less) for more stars.";
             if (worldComplete) note = "World complete! +" + Economy.WorldCompleteBonus + " bonus coins!";
-            UIKit.Label(Content, note, 38, Palette.Ink, UIKit.Top, new Vector2(760, 100), new Vector2(0, -515), TextAnchor.MiddleCenter, false);
+            UIKit.Label(Content, note, 38, Palette.Ink, UIKit.Top, new Vector2(760, 100), new Vector2(0, -678), TextAnchor.MiddleCenter, false);
 
-            var coinRow = UIKit.Node("Coins", Content, UIKit.Top, new Vector2(600, 110), new Vector2(0, -625));
+            var coinRow = UIKit.Node("Coins", Content, UIKit.Top, new Vector2(600, 110), new Vector2(0, -777));
             UIKit.Img(coinRow, Res.UI("coin"), UIKit.Center, new Vector2(100, 100), new Vector2(-110, 0));
             _coinText = UIKit.Label(coinRow, "+0", 70, Palette.Ink, UIKit.Center, new Vector2(260, 100), new Vector2(60, 0), TextAnchor.MiddleLeft);
             if (coins > 0 && A.Ads.RewardedReady(Placements.VictoryBonus))
             {
-                _bonus = UIKit.Button(Content, "purple", "x" + Economy.VictoryVideoMultiplier + " Coins", UIKit.Top, new Vector2(500, 140), new Vector2(0, -760), ClaimBonus, "ic_video", 54);
+                _bonus = UIKit.Button(Content, "purple", "x" + Economy.VictoryVideoMultiplier + " Coins", UIKit.Top, new Vector2(500, 140), new Vector2(0, -927), ClaimBonus, "ic_video", 54);
             }
             var next = A.Progress.Next(entry);
             bool nextAvailable = next != null && A.Progress.IsUnlocked(next);

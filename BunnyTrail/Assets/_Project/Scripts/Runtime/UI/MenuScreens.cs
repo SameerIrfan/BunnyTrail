@@ -17,10 +17,10 @@ namespace BunnyTrail
             Root = bg.rectTransform;
             UIKit.Img(bg.transform, Res.UI("coin"), UIKit.Left, new Vector2(92, 92), new Vector2(40, 2));
             _text = UIKit.Label(bg.transform, "0", 50, Palette.Ink, UIKit.Center, new Vector2(160, 80), new Vector2(10, 2));
-            var plus = UIKit.RoundButton(bg.transform, "green", "ic_plus", UIKit.Right, 74, new Vector2(-30, 2), () => App.I.UI.Popup<StorePopup>("Shop", new Vector2(920, 1500)), 0.5f);
+            var plus = UIKit.RoundButton(bg.transform, "green", "ic_plus", UIKit.Right, 74, new Vector2(-30, 2), () => App.I.UI.Popup<StorePopup>("Shop", new Vector2(920, 1700)), 0.5f);
             var btn = bg.gameObject.AddComponent<Button>();
             btn.transition = Selectable.Transition.None;
-            btn.onClick.AddListener(() => App.I.UI.Popup<StorePopup>("Shop", new Vector2(920, 1500)));
+            btn.onClick.AddListener(() => App.I.UI.Popup<StorePopup>("Shop", new Vector2(920, 1700)));
         }
 
         public void Refresh() { if (_text) _text.text = App.I.Economy.Coins.ToString(); }
@@ -29,28 +29,58 @@ namespace BunnyTrail
     public sealed class MainMenuScreen : UIScreen
     {
         CoinChip _coins;
-        Button _gift, _free;
+        Button _gift, _free, _wheel, _pass;
+        GameObject _giftDot, _wheelDot, _passDot;
         Text _playSub;
+        static bool _autoCalendarShown;
         static App A => App.I;
+
+        public static void OpenCalendar() => A.UI.Popup<CalendarPopup>("Daily Rewards", new Vector2(940, 1360));
+        public static void OpenWheel() => A.UI.Popup<WheelPopup>("Lucky Wheel", new Vector2(940, 1460));
+        public static void OpenPass() => A.UI.Popup<PassPopup>("Garden Pass", new Vector2(960, 1600));
+
+        static GameObject Dot(Transform parent)
+        {
+            var d = UIKit.Img(parent, Res.UI("round_pink"), UIKit.TopRight, new Vector2(54, 56), new Vector2(-6, -6));
+            UIKit.Label(d.transform, "!", 34, Palette.Ink, UIKit.Center, new Vector2(50, 50), new Vector2(0, 3));
+            return d.gameObject;
+        }
+
+        Button SideButton(string color, string icon, string label, float y, System.Action act, out GameObject dot)
+        {
+            var b = UIKit.RoundButton(Root, color, icon, UIKit.TopLeft, 140, new Vector2(96, y), act, 0.5f);
+            UIKit.Label(Root, label, 30, Palette.Cream, UIKit.TopLeft, new Vector2(190, 44), new Vector2(96, y - 92),
+                TextAnchor.MiddleCenter, true, Palette.Pine, 3f);
+            dot = Dot(b.transform);
+            return b;
+        }
 
         protected override void Build()
         {
             _coins = new CoinChip(Root, UIKit.TopLeft, new Vector2(180, -80));
-            _gift = UIKit.RoundButton(Root, "pink", "ic_gift", UIKit.TopRight, 130, new Vector2(-84, -84), () => A.UI.Popup<DailyPopup>("Daily Gift", new Vector2(860, 900)), 0.5f);
+            _gift = UIKit.RoundButton(Root, "pink", "ic_gift", UIKit.TopRight, 130, new Vector2(-84, -84), OpenCalendar, 0.5f);
+            _giftDot = Dot(_gift.transform);
+            _wheel = SideButton("yellow", "ic_wheel", "Spin", -660, OpenWheel, out _wheelDot);
+            _pass = SideButton("green", "ic_pass", "Pass", -880, OpenPass, out _passDot);
             _free = UIKit.RoundButton(Root, "purple", "ic_video", UIKit.TopRight, 130, new Vector2(-234, -84), FreeCoins, 0.46f);
             UIKit.Img(_free.transform, Res.UI("coin"), UIKit.BottomRight, new Vector2(60, 60), new Vector2(-12, 12));
 
-            var logo = UIKit.Img(Root, Res.UI("logo"), UIKit.Top, new Vector2(900, 468), new Vector2(0, -400));
+            var logo = UIKit.Img(Root, Res.UI("logo"), UIKit.Top, new Vector2(850, 434), new Vector2(0, -335));
             logo.name = "Logo";
+            UIKit.Label(Root, "Clear the Way. Find the Carrot.", 39, Palette.Pine, UIKit.Top,
+                new Vector2(860, 65), new Vector2(0, -524), font: Res.FontTitle);
             Tw.Value(0, 1, 100000f, k => { if (logo) logo.rectTransform.localRotation = Quaternion.Euler(0, 0, Mathf.Sin(Time.unscaledTime * 1.3f) * 1.5f); }, Ease.Linear, 0, logo.rectTransform);
 
-            var play = UIKit.Button(Root, "green", "PLAY", UIKit.Bottom, new Vector2(600, 210), new Vector2(0, 430), () => A.PlayLevel(A.Progress.Current()), "ic_play", 96);
-            _playSub = UIKit.Label(play.transform, "", 34, Color.white, UIKit.Bottom, new Vector2(500, 50), new Vector2(26, 36), TextAnchor.MiddleCenter, false, new Color(0, 0, 0, 0.2f), 2f);
+            var play = UIKit.Button(Root, "green", "PLAY", UIKit.Bottom, new Vector2(620, 190), new Vector2(0, 408), () => A.PlayLevel(A.Progress.Current()), "ic_play", 96);
+            var playLabel = play.transform.Find("Text").GetComponent<RectTransform>();
+            playLabel.anchoredPosition += new Vector2(0, 18);
+            _playSub = UIKit.Label(play.transform, "", 32, Palette.Cream, UIKit.Bottom,
+                new Vector2(500, 46), new Vector2(32, 31), TextAnchor.MiddleCenter, false);
             var row = new[]
             {
                 ("blue", "ic_levels", "Worlds", (System.Action)(() => A.GoToWorlds())),
                 ("pink", "ic_wardrobe", "Bunny", (System.Action)(() => A.UI.Show<CollectionScreen>())),
-                ("orange", "ic_cart", "Shop", (System.Action)(() => A.UI.Popup<StorePopup>("Shop", new Vector2(920, 1500)))),
+                ("orange", "ic_cart", "Shop", (System.Action)(() => A.UI.Popup<StorePopup>("Shop", new Vector2(920, 1700)))),
                 ("purple", "ic_gear", "Settings", (System.Action)(() => A.UI.Popup<SettingsPopup>("Settings", new Vector2(880, 1240)))),
             };
             for (int i = 0; i < row.Length; i++)
@@ -58,7 +88,8 @@ namespace BunnyTrail
                 float x = (i - 1.5f) * 230;
                 var (col, ic, label, act) = row[i];
                 UIKit.RoundButton(Root, col, ic, UIKit.Bottom, 170, new Vector2(x, 200), act);
-                UIKit.Label(Root, label, 36, Color.white, UIKit.Bottom, new Vector2(220, 50), new Vector2(x, 88), TextAnchor.MiddleCenter, true, Palette.InkSoft, 3f);
+                UIKit.Label(Root, label, 35, Palette.Cream, UIKit.Bottom, new Vector2(220, 50), new Vector2(x, 88),
+                    TextAnchor.MiddleCenter, true, Palette.Pine, 3f);
             }
         }
 
@@ -80,17 +111,31 @@ namespace BunnyTrail
         {
             A.Economy.Changed -= Refresh;
             A.Economy.Changed += Refresh;
+            A.Rewards.Changed -= Refresh;
+            A.Rewards.Changed += Refresh;
             Refresh();
+            if (!_autoCalendarShown && A.Rewards.CalendarAvailable && !AutoShot.Requested)
+            {
+                _autoCalendarShown = true;
+                Tw.Delay(0.8f, () => { if (A.UI.Current == this && !A.UI.HasPopup) OpenCalendar(); });
+            }
         }
 
-        public override void OnHide() => A.Economy.Changed -= Refresh;
+        public override void OnHide()
+        {
+            A.Economy.Changed -= Refresh;
+            A.Rewards.Changed -= Refresh;
+        }
 
         public override void Refresh()
         {
             _coins.Refresh();
             var cur = A.Progress.Current();
             _playSub.text = cur != null ? "Level " + cur.Id : "";
-            bool gift = A.Economy.DailyAvailable;
+            bool gift = A.Rewards.CalendarAvailable;
+            _giftDot.SetActive(gift);
+            _wheelDot.SetActive(A.Rewards.AnySpinWithoutAd);
+            _passDot.SetActive(A.Rewards.Claimable > 0);
             Tw.Kill(_gift.transform);
             _gift.transform.localScale = Vector3.one;
             if (gift)
@@ -115,7 +160,7 @@ namespace BunnyTrail
                 .transform.Find("Icon").GetComponent<Image>().color = Palette.InkSoft;
             var rib = UIKit.Img(Root, Res.UI("9s_96_ribbon"), UIKit.Top, new Vector2(700, 170), new Vector2(0, -90));
             rib.type = Image.Type.Sliced;
-            UIKit.Label(rib.transform, "Worlds", 66, Color.white, UIKit.Center, new Vector2(480, 110), new Vector2(0, 14), TextAnchor.MiddleCenter, true, new Color(0.55f, 0.2f, 0.3f, 0.8f), 3f);
+            UIKit.Label(rib.transform, "Worlds", 66, Color.white, UIKit.Center, new Vector2(480, 110), new Vector2(0, 14), TextAnchor.MiddleCenter, true, font: Res.FontTitle);
 
             var view = UIKit.Stretch("Scroll", Root);
             view.offsetMax = new Vector2(0, -190);
@@ -148,7 +193,7 @@ namespace BunnyTrail
                 });
                 var nameBg = UIKit.Img(card.transform, Res.UI("9s_46_chip"), UIKit.Bottom, new Vector2(620, 110), new Vector2(0, 30));
                 nameBg.type = Image.Type.Sliced;
-                UIKit.Label(nameBg.transform, (i + 1) + ". " + w.Name, 52, Palette.Ink, UIKit.Center, new Vector2(580, 90), new Vector2(0, 2));
+                UIKit.Label(nameBg.transform, (i + 1) + ". " + w.Name, 52, Palette.Ink, UIKit.Center, new Vector2(580, 90), new Vector2(0, 2), font: Res.FontTitle);
                 var info = UIKit.Img(card.transform, Res.UI("9s_46_chip"), UIKit.TopRight, new Vector2(320, 96), new Vector2(-180, -70));
                 info.type = Image.Type.Sliced;
                 UIKit.Img(info.transform, Res.UI("star"), UIKit.Left, new Vector2(76, 76), new Vector2(46, 2));
@@ -212,7 +257,7 @@ namespace BunnyTrail
                 .transform.Find("Icon").GetComponent<Image>().color = Palette.InkSoft;
             var rib = UIKit.Img(Root, Res.UI("9s_96_ribbon"), UIKit.Top, new Vector2(720, 170), new Vector2(0, -90));
             rib.type = Image.Type.Sliced;
-            _title = UIKit.Label(rib.transform, "", 56, Color.white, UIKit.Center, new Vector2(520, 110), new Vector2(0, 14), TextAnchor.MiddleCenter, true, new Color(0.55f, 0.2f, 0.3f, 0.8f), 3f);
+            _title = UIKit.Label(rib.transform, "", 56, Color.white, UIKit.Center, new Vector2(520, 110), new Vector2(0, 14), TextAnchor.MiddleCenter, true, font: Res.FontTitle);
             var chip = UIKit.Img(Root, Res.UI("9s_46_chip"), UIKit.TopRight, new Vector2(240, 96), new Vector2(-140, -210));
             chip.type = Image.Type.Sliced;
             UIKit.Img(chip.transform, Res.UI("star"), UIKit.Left, new Vector2(70, 70), new Vector2(42, 2));
@@ -251,11 +296,12 @@ namespace BunnyTrail
                 var e = w.Levels[i];
                 bool unlocked = A.Progress.IsUnlocked(e);
                 bool done = A.Progress.IsCompleted(e);
-                var node = UIKit.Img(_content, Res.UI(done ? "node_done" : unlocked ? "node_open" : "node_locked"), UIKit.Bottom, new Vector2(190, 196), positions[i], null, true);
+                string style = done ? "node_done" : e == current ? "node_current" : unlocked ? "node_open" : "node_locked";
+                var node = UIKit.Img(_content, Res.UI(style), UIKit.Bottom, new Vector2(190, 196), positions[i], null, true);
                 if (unlocked)
-                    UIKit.Label(node.transform, e.Number.ToString(), 72, Color.white, UIKit.Center, new Vector2(160, 120), new Vector2(0, 8), TextAnchor.MiddleCenter, true, new Color(0, 0, 0, 0.25f), 3f);
+                    UIKit.Label(node.transform, e.Number.ToString(), 72, Palette.Ink, UIKit.Center, new Vector2(160, 120), new Vector2(0, 8), font: Res.FontTitle);
                 else
-                    UIKit.Img(node.transform, Res.UI("ic_lock"), UIKit.Center, new Vector2(80, 80), new Vector2(0, 6));
+                    UIKit.Img(node.transform, Res.UI("ic_lock"), UIKit.Center, new Vector2(80, 80), new Vector2(0, 6), Palette.InkSoft);
                 if (done)
                 {
                     int s = A.Progress.Stars(e);

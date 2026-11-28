@@ -9,6 +9,7 @@ namespace BunnyTrail
         public const string CoinsSmall = "coins_small";
         public const string CoinsMedium = "coins_medium";
         public const string CoinsLarge = "coins_large";
+        public const string GoldenPass = "golden_pass";
 
         public static readonly Dictionary<string, int> Coins = new Dictionary<string, int>
         {
@@ -17,7 +18,7 @@ namespace BunnyTrail
 
         public static readonly Dictionary<string, string> FallbackPrice = new Dictionary<string, string>
         {
-            { RemoveAds, "$2.99" }, { CoinsSmall, "$0.99" }, { CoinsMedium, "$2.99" }, { CoinsLarge, "$5.99" },
+            { RemoveAds, "$2.99" }, { CoinsSmall, "$0.99" }, { CoinsMedium, "$2.99" }, { CoinsLarge, "$5.99" }, { GoldenPass, "$3.99" },
         };
     }
 
@@ -63,6 +64,10 @@ namespace BunnyTrail
                 _save.Data.removeAds = true;
                 _save.Save();
                 _economy.AddCoins(Economy.RemoveAdsBonus);
+            }
+            else if (productId == Products.GoldenPass)
+            {
+                App.I?.Rewards?.ActivateGolden();
             }
             else if (Products.Coins.TryGetValue(productId, out var coins))
             {

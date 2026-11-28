@@ -8,7 +8,7 @@ namespace BunnyTrail
     {
         static readonly Dictionary<string, Sprite> _sprites = new Dictionary<string, Sprite>();
         static readonly Dictionary<string, AudioClip> _clips = new Dictionary<string, AudioClip>();
-        static Font _black, _bold;
+        static Font _black, _bold, _title;
         static Material _spriteMat;
 
         public static Sprite Board(string name) => Sprite("Art/Board/" + name);
@@ -37,6 +37,15 @@ namespace BunnyTrail
         public static Font FontBlack => _black ? _black : (_black = Resources.Load<Font>("Fonts/Roboto-Black"));
         public static Font FontBold => _bold ? _bold : (_bold = Resources.Load<Font>("Fonts/Roboto-Bold"));
 
+        public static Font FontTitle
+        {
+            get
+            {
+                if (!_title) _title = Resources.Load<Font>("Fonts/BreeSerif-Regular");
+                return _title ? _title : FontBlack;
+            }
+        }
+
         public static Material SpriteMaterial => _spriteMat ? _spriteMat : (_spriteMat = Resources.Load<Material>("Materials/SpriteUnlit"));
 
         /// <summary>Create a sprite GameObject with the shared unlit material.</summary>
@@ -55,10 +64,12 @@ namespace BunnyTrail
 
     public static class Palette
     {
-        public static readonly Color Ink = C(74, 52, 46);
-        public static readonly Color InkSoft = C(110, 82, 70);
-        public static readonly Color Cream = C(255, 247, 230);
+        public static readonly Color Ink = C(43, 59, 45);
+        public static readonly Color InkSoft = C(83, 88, 65);
+        public static readonly Color Cream = C(255, 247, 228);
         public static readonly Color White = Color.white;
+        public static readonly Color Pine = C(31, 64, 48);
+        public static readonly Color Terracotta = C(153, 69, 44);
         public static readonly Color Green = C(124, 192, 92);
         public static readonly Color Orange = C(247, 162, 70);
         public static readonly Color Blue = C(104, 172, 226);

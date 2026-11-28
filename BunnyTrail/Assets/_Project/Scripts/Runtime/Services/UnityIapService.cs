@@ -51,6 +51,7 @@ namespace BunnyTrail
                     new ProductDefinition(Products.CoinsSmall, ProductType.Consumable),
                     new ProductDefinition(Products.CoinsMedium, ProductType.Consumable),
                     new ProductDefinition(Products.CoinsLarge, ProductType.Consumable),
+                    new ProductDefinition(Products.GoldenPass, ProductType.Consumable),
                 });
             }
             catch (Exception e)

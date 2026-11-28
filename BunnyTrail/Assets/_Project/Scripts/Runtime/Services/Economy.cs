@@ -37,6 +37,7 @@ namespace BunnyTrail
             new Cosmetic { Id = "straw_hat", Name = "Straw Hat", Sprite = "cos_straw_hat", Slot = "head", Price = 500 },
             new Cosmetic { Id = "acorn_cap", Name = "Acorn Cap", Sprite = "cos_acorn_cap", Slot = "head", Price = 650 },
             new Cosmetic { Id = "carrot_pack", Name = "Carrot Backpack", Sprite = "cos_carrot_pack", Slot = "back", Price = 800 },
+            new Cosmetic { Id = Rewards.GoldenCrown, Name = "Golden Crown", Sprite = "cos_gold_crown", Slot = "head", Price = -1 },
         };
 
         public static Cosmetic FindCosmetic(string id) => Cosmetics.Find(c => c.Id == id);
@@ -117,12 +118,21 @@ namespace BunnyTrail
 
         // ---------------- cosmetics ----------------
         public bool Owns(string id) => D.owned.Contains(id);
+
+        /// <summary>Give a cosmetic for free (pass reward) and wear it.</summary>
+        public void GrantCosmetic(string id)
+        {
+            var c = FindCosmetic(id);
+            if (c == null) return;
+            if (!D.owned.Contains(id)) D.owned.Add(id);
+            Equip(c, true);
+        }
         public bool IsEquipped(string id) => D.equipped.Contains(id);
 
         public bool Buy(Cosmetic c)
         {
             if (Owns(c.Id)) return true;
-            if (D.coins < c.Price) return false;
+            if (c.Price < 0 || D.coins < c.Price) return false;
             D.coins -= c.Price;
             D.owned.Add(c.Id);
             Equip(c, true);

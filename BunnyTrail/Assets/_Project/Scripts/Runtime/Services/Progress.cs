@@ -142,6 +142,15 @@ namespace BunnyTrail
             return All.Count > 0 ? All[0] : null;
         }
 
+        /// <summary>Skip a level with a rewarded video: it counts as completed with one star (no coins).</summary>
+        public void Skip(LevelEntry e)
+        {
+            var r = D.Record(e.Id, true);
+            if (r.stars < 1) r.stars = 1;
+            if (!D.skipped.Contains(e.Id)) D.skipped.Add(e.Id);
+            _save.Save();
+        }
+
         /// <summary>Record a completion. Returns previous stars.</summary>
         public int Record(LevelEntry e, int stars, int moves)
         {

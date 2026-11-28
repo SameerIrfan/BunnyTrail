@@ -4,7 +4,7 @@ import os
 import sys
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(__file__))
 from papercraft import *  # noqa
@@ -30,31 +30,32 @@ def ui(im, name):
 
 def panel():
     c = Canvas(256, 256)
-    c.poly(rrect(10, 8, 246, 240, 54, wob=0.8), UI_CREAM)
-    c.stitch(rrect(28, 26, 228, 222, 38), (222, 196, 160), w=3, dash=10, gap=8, closed=True)
-    return c.finish(edge=6, edge_color=WHITE, shadow_off=(4, 8), shadow_blur=6, shadow_alpha=0.28)
+    c.poly(rrect(10, 15, 246, 243, 54, wob=0.6), (192, 158, 103))
+    c.poly(rrect(10, 8, 246, 235, 54, wob=0.6), (255, 251, 237))
+    c.poly(rrect(17, 15, 239, 228, 48), UI_CREAM)
+    c.stitch(rrect(29, 27, 227, 216, 38), (192, 158, 109), w=2.1, dash=7, gap=9, closed=True)
+    return c.finish(edge=3, edge_color=(255, 251, 237), shadow_off=(4, 7), shadow_blur=5, shadow_alpha=0.25)
 
 
 def button(col):
     c = Canvas(240, 170)
-    lip = darker(col, 0.78)
-    c.poly(rrect(8, 14, 232, 160, 58, wob=0.5), lip)
-    c.poly(rrect(8, 6, 232, 148, 58, wob=0.5), col)
-    c.poly(rrect(26, 16, 214, 48, 16), lighter(col, 0.22))
-    st = lighter(col, 0.45) if col != UI_CREAM else (222, 196, 160)
-    c.stitch(rrect(22, 20, 218, 134, 44), st, w=3, dash=10, gap=8, closed=True)
-    return c.finish(edge=5, edge_color=WHITE, shadow_off=(3, 6), shadow_blur=4, shadow_alpha=0.26)
+    c.poly(rrect(8, 11, 232, 158, 48), darker(col, 0.62))
+    c.poly(rrect(8, 5, 232, 143, 48), col)
+    c.poly(rrect(25, 12, 215, 24, 6), lighter(col, 0.28))
+    c.stitch(rrect(23, 20, 217, 128, 37), lighter(col, 0.50) if col == UI_GREEN else darker(col, 0.82),
+             w=1.9, dash=7, gap=9, closed=True)
+    return c.finish(edge=3, edge_color=UI_CREAM, shadow_off=(3, 4), shadow_blur=4, shadow_alpha=0.22)
 
 
 def round_button(col):
     c = Canvas(170, 176)
-    lip = darker(col, 0.78)
-    c.circle(85, 92, 72, lip)
+    c.circle(85, 92, 72, darker(col, 0.65))
     c.circle(85, 84, 72, col)
-    c.ellipse(85, 44, 40, 14, lighter(col, 0.25), wob=0.02)
-    st = lighter(col, 0.45) if col != UI_CREAM else (222, 196, 160)
-    c.stitch(blob(85, 84, 58, 58, wob=0, n=60), st, w=3, dash=9, gap=7, closed=True)
-    return c.finish(edge=5, edge_color=WHITE, shadow_off=(3, 6), shadow_blur=4, shadow_alpha=0.26)
+    c.arc(85, 84, 63, 205, 335, lighter(col, 0.34), 2.5)
+    c.stitch(blob(85, 84, 60, 60, wob=0, n=60),
+             lighter(col, 0.50) if col == UI_GREEN else darker(col, 0.82),
+             w=2, dash=7, gap=9, closed=True)
+    return c.finish(edge=3, edge_color=UI_CREAM, shadow_off=(3, 5), shadow_blur=4, shadow_alpha=0.24)
 
 
 def pill(col, alpha=255, stitch=True):
@@ -66,14 +67,15 @@ def pill(col, alpha=255, stitch=True):
 
 
 def ribbon(col):
-    c = Canvas(480, 170)
-    d = darker(col, 0.78)
-    c.piece([(10, 60), (90, 60), (90, 150), (10, 150), (40, 105)], d, lift=2)
-    c.piece([(470, 60), (390, 60), (390, 150), (470, 150), (440, 105)], d, lift=2)
-    c.piece(rrect(60, 30, 420, 130, 18, wob=0.5), col, lift=3)
-    c.stitch([(84, 46), (396, 46)], lighter(col, 0.5), w=3)
-    c.stitch([(84, 114), (396, 114)], lighter(col, 0.5), w=3)
-    return c.finish(edge=5, edge_color=WHITE)
+    c = Canvas(480, 190)
+    d = darker(col, 0.72)
+    c.piece([(5, 65), (93, 65), (96, 162), (6, 162), (35, 112)], d, lift=2)
+    c.piece([(475, 65), (387, 65), (384, 162), (474, 162), (446, 112)], d, lift=2)
+    c.piece(rrect(53, 31, 427, 139, 26, wob=0.4), col, lift=3)
+    c.stitch([(83, 44), (397, 44)], lighter(col, 0.43), w=2.4, gap=8)
+    c.stitch([(83, 126), (397, 126)], lighter(col, 0.43), w=2.4, gap=8)
+    # Slice borders are 96 px, so allow a small stretchable centre in both directions.
+    return c.finish(edge=3, edge_color=UI_CREAM).resize((480, 198), Image.LANCZOS)
 
 
 # ================================================================ icons (white glyphs)
@@ -81,11 +83,11 @@ def ribbon(col):
 def glyph(fn, size=128):
     c = Canvas(size, size)
     fn(c, size / 2, size / 2)
-    return c.finish(edge=0, shadow=True, grain=False, shadow_off=(0, 4), shadow_blur=2, shadow_alpha=0.30)
+    return c.finish(edge=0, shadow=False, grain=False)
 
 
 W = WHITE
-LW = 13
+LW = 14
 
 
 def g_back(c, x, y):
@@ -317,7 +319,7 @@ def video_badge():
 
 def node(state):
     c = Canvas(180, 186)
-    cols = {'done': UI_GREEN, 'open': UI_ORANGE, 'locked': UI_GRAY}
+    cols = {'done': (163, 196, 125), 'open': UI_CREAM, 'current': UI_ORANGE, 'locked': UI_GRAY}
     col = cols[state]
     c.circle(90, 98, 70, darker(col, 0.78))
     c.circle(90, 90, 70, col)
@@ -328,120 +330,37 @@ def node(state):
 
 def path_dot():
     c = Canvas(44, 44)
-    c.ellipse(22, 22, 13, 10, (255, 246, 220), wob=0.06)
+    c.ellipse(22, 22, 12, 8, (255, 242, 202), wob=0.06, rot=-0.22)
     return c.finish(edge=0, shadow=True, shadow_off=(1, 2), shadow_blur=1.5)
 
 
 # ================================================================ logo
 
-LETTERS = {}
-
-
-def bowl(x0, y0, y1, w):
-    r = (y1 - y0) / 2
-    pts = [(x0, y0), (x0 + w - r, y0)]
-    for i in range(1, 16):
-        a = -math.pi / 2 + math.pi * i / 16
-        pts.append((x0 + w - r + r * math.cos(a), y0 + r + r * math.sin(a)))
-    pts += [(x0 + w - r, y1), (x0, y1)]
-    return pts
-
-
-def L_B():
-    return [[(14, 0), (14, 130)], bowl(14, 0, 62, 66), bowl(14, 62, 130, 76)]
-
-
-def L_U():
-    pts = [(12, 0), (12, 82)]
-    for i in range(1, 16):
-        a = math.pi - math.pi * i / 16
-        pts.append((47 + 35 * math.cos(a), 82 + 44 * math.sin(a)))
-    pts += [(82, 82), (82, 0)]
-    return [pts]
-
-
-def L_N():
-    return [[(12, 130), (12, 0), (82, 130), (82, 0)]]
-
-
-def L_Y():
-    return [[(4, 0), (46, 62)], [(88, 0), (46, 62), (46, 130)]]
-
-
-def L_T():
-    return [[(0, 4), (92, 4)], [(46, 4), (46, 130)]]
-
-
-def L_R():
-    return [[(14, 130), (14, 0)], bowl(14, 0, 66, 70), [(40, 66), (84, 130)]]
-
-
-def L_A():
-    return [[(4, 130), (46, 0), (88, 130)], [(24, 88), (68, 88)]]
-
-
-def L_L():
-    return [[(14, 0), (14, 128), (82, 128)]]
-
-
-def letter_img(strokes, col, w=100, h=140):
-    c = Canvas(w + 60, h + 60)
-    for s in strokes:
-        pts = [(x + 30, y + 30) for x, y in s]
-        c.line(pts, darker(col, 0.8), 34)
-    for s in strokes:
-        pts = [(x + 30, y + 26) for x, y in s]
-        c.line(pts, col, 34)
-    for s in strokes:
-        pts = [(x + 30, y + 26) for x, y in s]
-        c.stitch(pts, lighter(col, 0.55), w=3.2, dash=8, gap=7)
-    return c
-
-
-def carrot_letter():
-    c = Canvas(160, 200)
-    body = [(52, 52), (108, 52), (84, 186), (76, 186)]
-    pts = []
-    for i in range(4):
-        a, b = body[i], body[(i + 1) % 4]
-        for k in range(10):
-            t = k / 10
-            pts.append((a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t))
-    c.piece(wobble_pts(pts, 1.5), CARROT, lift=3)
-    for y in (82, 112, 142):
-        c.line([(66, y), (96, y - 4)], CARROT_D, 4)
-    for ang, col in [(-120, LEAF_D), (-90, LEAF), (-60, LEAF_D)]:
-        a = math.radians(ang)
-        c.piece(blob(80 + 26 * math.cos(a), 48 + 26 * math.sin(a), 26, 11, rot=a), col, lift=2)
-    return c
-
-
 def logo():
-    seed(404)
-    W_, H_ = 1000, 520
-    big = Image.new('RGBA', (W_ * SS, H_ * SS), (0, 0, 0, 0))
-    word1 = [('B', L_B, UI_ORANGE), ('U', L_U, UI_GREEN), ('N', L_N, UI_BLUE), ('N', L_N, UI_PINK), ('Y', L_Y, UI_YELLOW)]
-    word2 = [('T', L_T, UI_PURPLE), ('R', L_R, UI_GREEN), ('A', L_A, UI_ORANGE), ('I', None, None), ('L', L_L, UI_BLUE)]
-    for row, word in enumerate((word1, word2)):
-        x = 90 if row == 0 else 140
-        y = 20 if row == 0 else 260
-        for i, (ch, fn, col) in enumerate(word):
-            if fn is None:
-                lc = carrot_letter()
-                rot = 8
-            else:
-                lc = letter_img(fn(), col)
-                rot = [-6, 4, -3, 5, -4][i]
-            im = lc.im.rotate(rot, resample=Image.BICUBIC, expand=False)
-            yy = y + (10 if i % 2 else 0)
-            big.alpha_composite(im, (int(x * SS), int(yy * SS)))
-            x += 150 if fn is not None else 130
-    c = Canvas(W_, H_)
-    c.im = big
-    return c.finish(edge=10, edge_color=WHITE, shadow_off=(6, 10), shadow_blur=6, shadow_alpha=0.32)
+    """Bree Serif layered like coloured paper, with carrot and ear accents."""
+    w, h = 864, 480
+    im = Image.new("RGBA", (w, h))
+    face = ImageFont.truetype(os.path.join(BASE, "Resources", "Fonts", "BreeSerif-Regular.ttf"), 188)
+    d = ImageDraw.Draw(im)
+    d.text((430, 156), "Bunny", font=face, anchor="mm", fill=(74, 107, 72),
+           stroke_fill=(255, 248, 225), stroke_width=10)
+    d.text((417, 316), "Trail", font=face, anchor="mm", fill=(153, 69, 44),
+           stroke_fill=(255, 248, 225), stroke_width=10)
+    accents = Canvas(w, h)
+    for x, y, angle in [(109, 76, -0.55), (122, 60, 0.28)]:
+        accents.ellipse(x, y, 14, 39, PINK, lift=2, rot=angle)
+        accents.ellipse(x, y, 5, 26, (255, 223, 210), rot=angle)
+    accents.piece([(675, 287), (724, 312), (661, 376), (654, 369)], CARROT, lift=3)
+    for x, y, angle in [(702, 284, -0.68), (719, 288, 0.25), (730, 302, 0.81)]:
+        accents.ellipse(x, y, 9, 22, LEAF, lift=2, rot=angle)
+    for ys in (315, 331, 345):
+        accents.line([(695-(ys-315)//2, ys), (706-(ys-315)//2, ys+6)], CARROT_D, 2.4)
+    for x, y, r in [(795, 146, 16), (757, 195, 8), (97, 315, 12), (122, 351, 6)]:
+        accents.poly(round_star(x, y, r, r*0.36, n=4), (222, 155, 76))
+    im.alpha_composite(accents.finish(edge=3, edge_color=UI_CREAM, shadow=False))
+    im = apply_grain(im, 2.4)
+    return add_shadow(im, (1, 6), 4, 0.31)
 
-
-# ================================================================ backgrounds
 
 def gradient(w, h, top, bottom):
     a = np.zeros((h, w, 4), np.uint8)
@@ -554,45 +473,57 @@ def world_card(kind):
 
 # ================================================================ app icon & store
 
-def app_icon(size=512, full_bleed=True):
+def adaptive_bg(size=432):
     seed(808)
     c = Canvas(size, size)
-    c.im = gradient(size * SS, size * SS, (150, 212, 240), (210, 238, 230))
-    from PIL import ImageDraw as D
-    c.d = D.Draw(c.im, 'RGBA')
-    s = size / 512
-    c.piece([(0, 380 * s)] + [(x, 380 * s + 18 * s * math.sin(x / size * 6.28)) for x in range(0, size + 1, 16)] + [(size, size), (0, size)], (166, 208, 120), lift=5)
-    face = Canvas(420, 520)
-    gen_rabbit.bunny_face(face, 210, 320)
-    fim = face.finish(edge=6, shadow_off=(4, 8), shadow_blur=5).resize((int(360 * s), int(446 * s)), Image.LANCZOS)
-    im = c.finish(edge=0, shadow=False)
-    im.alpha_composite(fim, (int(76 * s), int(70 * s)))
-    car = Canvas(240, 240)
-    import gen_board
-    cim = gen_board.carrot(False).rotate(-24, resample=Image.BICUBIC, expand=True).resize((int(190 * s), int(190 * s)), Image.LANCZOS)
-    im.alpha_composite(cim, (int(300 * s), int(300 * s)))
-    return im
-
-
-def adaptive_bg(size=432):
-    c = Canvas(size, size)
-    c.im = gradient(size * SS, size * SS, (150, 212, 240), (210, 238, 230))
-    from PIL import ImageDraw as D
-    c.d = D.Draw(c.im, 'RGBA')
-    c.piece([(0, 300)] + [(x, 300 + 14 * math.sin(x / size * 6.28)) for x in range(0, size + 1, 16)] + [(size, size), (0, size)], (166, 208, 120), lift=5)
+    c.im = gradient(size * SS, size * SS, (255, 230, 155), (255, 245, 199))
+    c.d = ImageDraw.Draw(c.im, "RGBA")
+    s = size / 432
+    c.ellipse(208*s, 203*s, 152*s, 148*s, (255, 243, 183), wob=0.02)
+    c.poly([(0, 311*s), (90*s, 287*s), (220*s, 315*s), (340*s, 277*s),
+            (size, 296*s), (size, size), (0, size)], (181, 204, 123))
+    c.poly([(0, 363*s), (87*s, 335*s), (217*s, 370*s), (357*s, 326*s),
+            (size, 341*s), (size, size), (0, size)], (126, 174, 104))
+    for x, y in ((76, 117), (344, 133), (338, 201), (62, 265)):
+        c.poly(round_star(x*s, y*s, 14*s, 5*s, n=4), (255, 248, 221))
     return c.finish(edge=0, shadow=False)
 
 
-def adaptive_fg(size=432):
-    im = Image.new('RGBA', (size, size), (0, 0, 0, 0))
+def icon_carrot():
+    c = Canvas(170, 208)
+    c.piece(blob(82, 95, 36, 55, wob=0.07, rot=-0.35), CARROT, lift=3)
+    c.piece([(56, 116), (104, 142), (50, 190), (39, 181)], CARROT, lift=0)
+    c.ellipse(70, 104, 12, 31, lighter(CARROT, 0.25), wob=0.02, rot=0.3)
+    for x, y in [(72, 112), (67, 136), (57, 158)]:
+        c.line([(x, y), (x+14, y+5)], CARROT_D, 2.8)
+    for x, y, angle in [(98, 45, -0.5), (116, 44, 0.34), (131, 55, 0.88)]:
+        c.ellipse(x, y, 12, 31, LEAF, wob=0.05, rot=angle, lift=2)
+    return c.finish(edge=4, shadow_off=(2, 3), shadow_blur=3)
+
+
+def mascot_layer(size, scale):
+    im = Image.new("RGBA", (size, size))
     face = Canvas(420, 520)
     gen_rabbit.bunny_face(face, 210, 320)
-    fim = face.finish(edge=6, shadow_off=(4, 8), shadow_blur=5).resize((200, 248), Image.LANCZOS)
-    im.alpha_composite(fim, (106, 88))
-    import gen_board
-    cim = gen_board.carrot(False).rotate(-24, resample=Image.BICUBIC, expand=True).resize((110, 110), Image.LANCZOS)
-    im.alpha_composite(cim, (222, 222))
+    portrait = face.finish(edge=6, shadow_off=(4, 8), shadow_blur=5)
+    portrait = portrait.crop(portrait.getbbox())
+    portrait.thumbnail((round(size*scale*0.8), round(size*scale)), Image.LANCZOS)
+    pos = (round(size*0.45 - portrait.width/2), round(size*0.51 - portrait.height/2))
+    im.alpha_composite(portrait, pos)
+    carrot = icon_carrot()
+    carrot.thumbnail((round(size*scale*0.38), round(size*scale*0.48)), Image.LANCZOS)
+    im.alpha_composite(carrot, (round(size*0.54), round(size*0.53)))
     return im
+
+
+def app_icon(size=512):
+    out = adaptive_bg(size)
+    out.alpha_composite(mascot_layer(size, 0.76))
+    return out
+
+
+def adaptive_fg(size=432):
+    return mascot_layer(size, 0.63)
 
 
 def feature_graphic():
@@ -623,7 +554,7 @@ def main():
         ui(round_button(col), 'round_' + k)
     ui(pill(INK, 225, stitch=False), '9s_46_toast')
     ui(pill(UI_CREAM), '9s_46_chip')
-    ui(ribbon(UI_PINK), '9s_96_ribbon')
+    ui(ribbon((140, 69, 52)), '9s_96_ribbon')
     glyphs = dict(back=g_back, next=g_next, pause=g_pause, play=g_play, undo=g_undo, reset=g_reset, replay=g_replay,
                   hint=g_hint, home=g_home, gear=g_gear, music=g_music, sound=g_sound, vibrate=g_vibrate, video=g_video,
                   cart=g_cart, wardrobe=g_wardrobe, close=g_close, check=g_check, shield=g_shield, info=g_info,
@@ -638,7 +569,7 @@ def main():
     ui(bulb_icon(), 'bulb')
     ui(undo_badge(), 'undo_badge')
     ui(video_badge(), 'video_badge')
-    for st in ('done', 'open', 'locked'):
+    for st in ('done', 'open', 'current', 'locked'):
         ui(node(st), 'node_' + st)
     ui(path_dot(), 'path_dot')
     ui(logo(), 'logo')

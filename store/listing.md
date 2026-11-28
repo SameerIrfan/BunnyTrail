@@ -28,6 +28,9 @@ From the bright Sunny Meadow and the Enchanted Forest to Mushroom Valley, the Fr
 💡 NO STRESS
 Undo, reset any time, and use a hint when you're stuck. There are no timers and no lives.
 
+🎁 DAILY TREATS
+Sign in every day for a growing 7-day gift calendar, spin the Lucky Wheel, open bonus chests and fill your monthly Garden Pass for coins, hints and a Golden Crown.
+
 👒 DRESS UP BUNNY
 Earn coins and treat Bunny to a flower crown, a straw hat, a cosy scarf and more.
 

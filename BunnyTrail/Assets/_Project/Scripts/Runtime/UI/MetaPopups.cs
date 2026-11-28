@@ -26,7 +26,7 @@ namespace BunnyTrail
             y -= 165;
             UIKit.Button(Content, "cream", "Privacy Policy", UIKit.Top, new Vector2(620, 140), new Vector2(0, y), () => Application.OpenURL(PrivacyPolicyUrl), null, 46);
             y -= 165;
-            UIKit.Label(Content, GameInfo.Title + " v" + Application.version + "\nArt, music & code made with love.\nFont: Roboto (Apache 2.0)", 32, Palette.InkSoft, UIKit.Bottom, new Vector2(760, 150), new Vector2(0, 110), TextAnchor.MiddleCenter, false);
+            UIKit.Label(Content, GameInfo.Title + " v" + Application.version + "\nArt, music & code made with love.\nFonts: Roboto and Bree Serif", 32, Palette.InkSoft, UIKit.Bottom, new Vector2(760, 150), new Vector2(0, 110), TextAnchor.MiddleCenter, false);
         }
 
         /// <summary>Music / sound / vibration toggles (also used by the pause menu).</summary>
@@ -50,7 +50,9 @@ namespace BunnyTrail
                     bool v = !it.get();
                     it.set(v);
                     A.Save.Save();
-                    b.GetComponent<Image>().sprite = Res.UI("round_" + (v ? "green" : "gray"));
+                    string tint = v ? "green" : "gray";
+                    b.GetComponent<Image>().sprite = Res.UI("round_" + tint);
+                    b.transform.Find("Icon").GetComponent<Image>().color = UIKit.ControlInk(tint);
                 });
                 UIKit.Label(parent, it.label, 34, Palette.InkSoft, anchor, new Vector2(220, 50), pos + new Vector2(x, -110), TextAnchor.MiddleCenter, true);
             }
@@ -66,6 +68,11 @@ namespace BunnyTrail
             AddClose();
             var A = App.I;
             float y = -210;
+            Item(ref y, "pass_badge", "Golden Pass", "Monthly pass: double gifts, no level ads, Golden Crown", () => "View", () =>
+            {
+                Close();
+                MainMenuScreen.OpenPass();
+            }, () => A.Rewards.GoldenActive);
             Item(ref y, "lock", "Remove Ads", "No more ads between levels\n+" + Economy.RemoveAdsBonus + " bonus coins", () => A.Iap.Price(Products.RemoveAds), () => Buy(Products.RemoveAds), () => A.Save.Data.removeAds);
             Item(ref y, "coin", "Handful of Coins", Products.Coins[Products.CoinsSmall] + " coins", () => A.Iap.Price(Products.CoinsSmall), () => Buy(Products.CoinsSmall), null);
             Item(ref y, "coin", "Basket of Coins", Products.Coins[Products.CoinsMedium] + " coins", () => A.Iap.Price(Products.CoinsMedium), () => Buy(Products.CoinsMedium), null);
@@ -118,37 +125,6 @@ namespace BunnyTrail
         }
     }
 
-    public sealed class DailyPopup : Popup
-    {
-        protected override void Build()
-        {
-            AddClose();
-            var A = App.I;
-            var gift = UIKit.Img(Content, Res.UI("gift"), UIKit.Top, new Vector2(240, 240), new Vector2(0, -280));
-            Tw.Value(0, 1, 100000f, k => { if (gift) gift.rectTransform.localRotation = Quaternion.Euler(0, 0, Mathf.Sin(Time.unscaledTime * 3) * 6); }, Ease.Linear, 0, gift.rectTransform);
-            if (!A.Economy.DailyAvailable)
-            {
-                UIKit.Label(Content, "You've opened today's gift!\nCome back tomorrow for another.", 44, Palette.Ink, UIKit.Center, new Vector2(740, 200), new Vector2(0, -120), TextAnchor.MiddleCenter, false);
-                return;
-            }
-            UIKit.Label(Content, "A gift for you: " + Economy.DailyGift + " coins!", 46, Palette.Ink, UIKit.Center, new Vector2(740, 120), new Vector2(0, -80), TextAnchor.MiddleCenter, false);
-            var dbl = UIKit.Button(Content, "purple", "Watch: Double it!", UIKit.Bottom, new Vector2(620, 150), new Vector2(0, 280), () =>
-            {
-                A.Ads.ShowRewarded(Placements.DailyDouble, () => Claim(true));
-            }, "ic_video", 48);
-            if (!A.Ads.RewardedReady(Placements.DailyDouble)) UIKit.SetInteractable(dbl, false);
-            UIKit.Button(Content, "green", "Collect " + Economy.DailyGift, UIKit.Bottom, new Vector2(620, 150), new Vector2(0, 110), () => Claim(false), "coin", 48);
-        }
-
-        void Claim(bool doubled)
-        {
-            var A = App.I;
-            int n = A.Economy.ClaimDaily(doubled);
-            if (n > 0) { A.Audio.Play("sfx_reward"); A.UI.Toast("+" + n + " coins!"); Fx.Sparkles(Vector3.zero, 1); }
-            Close();
-            A.UI.Current?.Refresh();
-        }
-    }
 
     /// <summary>Rabbit wardrobe: buy & equip cosmetics, previewed live on the menu rabbit.</summary>
     public sealed class CollectionScreen : UIScreen
@@ -164,27 +140,31 @@ namespace BunnyTrail
             _coins = new CoinChip(Root, UIKit.TopRight, new Vector2(-180, -84));
             var rib = UIKit.Img(Root, Res.UI("9s_96_ribbon"), UIKit.Top, new Vector2(700, 170), new Vector2(0, -230));
             rib.type = Image.Type.Sliced;
-            UIKit.Label(rib.transform, "Bunny's Closet", 56, Color.white, UIKit.Center, new Vector2(520, 110), new Vector2(0, 14), TextAnchor.MiddleCenter, true, new Color(0.55f, 0.2f, 0.3f, 0.8f), 3f);
+            UIKit.Label(rib.transform, "Bunny's Closet", 56, Color.white, UIKit.Center, new Vector2(520, 110), new Vector2(0, 14), TextAnchor.MiddleCenter, true, font: Res.FontTitle);
+            UIKit.Img(Root, Res.UI("closet_patch"), UIKit.TopRight, new Vector2(152, 152), new Vector2(-136, -487));
 
             var panel = UIKit.Img(Root, Res.UI("9s_70_panel"), UIKit.Bottom, new Vector2(1000, 860), new Vector2(0, 470));
             panel.type = Image.Type.Sliced;
             for (int i = 0; i < Economy.Cosmetics.Count; i++)
             {
                 var c = Economy.Cosmetics[i];
-                int col = i % 3, row = i / 3;
-                var pos = new Vector2((col - 1) * 310, 180 - row * 380);
-                var card = UIKit.Img(panel.transform, Res.UI("9s_46_chip"), UIKit.Center, new Vector2(290, 350), pos, null, true);
+                int col = i % 4, row = i / 4;
+                int inRow = row == 0 ? 4 : Economy.Cosmetics.Count - 4;
+                var pos = new Vector2((col - (inRow - 1) / 2f) * 238, 190 - row * 380);
+                var card = UIKit.Img(panel.transform, Res.UI("9s_46_chip"), UIKit.Center, new Vector2(226, 350), pos, null, true);
                 card.type = Image.Type.Sliced;
-                UIKit.Img(card.transform, Res.Rabbit(c.Sprite), UIKit.Top, new Vector2(200, 150), new Vector2(0, -95));
-                UIKit.Label(card.transform, c.Name, 34, Palette.Ink, UIKit.Center, new Vector2(270, 60), new Vector2(0, -10));
-                var b = UIKit.Button(card.transform, "green", " ", UIKit.Bottom, new Vector2(240, 110), new Vector2(0, 70), () => Tap(c), null, 38);
+                UIKit.Img(card.transform, Res.Rabbit(c.Sprite), UIKit.Top, new Vector2(170, 140), new Vector2(0, -92));
+                UIKit.Label(card.transform, c.Name, 30, Palette.Ink, UIKit.Center, new Vector2(210, 70), new Vector2(0, -12));
+                var b = UIKit.Button(card.transform, "green", " ", UIKit.Bottom, new Vector2(200, 104), new Vector2(0, 66), () => Tap(c), null, 34);
                 _cards.Add(() =>
                 {
                     bool owned = A.Economy.Owns(c.Id);
                     bool eq = A.Economy.IsEquipped(c.Id);
                     var img = b.GetComponent<Image>();
-                    img.sprite = Res.UI("9s_64_btn_" + (eq ? "pink" : owned ? "blue" : "green"));
-                    UIKit.SetText(b, eq ? "Wearing" : owned ? "Wear" : c.Price + "");
+                    string tint = eq ? "pink" : owned ? "blue" : "green";
+                    img.sprite = Res.UI("9s_64_btn_" + tint);
+                    b.GetComponentInChildren<Text>().color = UIKit.ControlInk(tint);
+                    UIKit.SetText(b, eq ? "Wearing" : owned ? "Wear" : c.Price < 0 ? "Pass" : c.Price + "");
                 });
             }
         }
@@ -193,6 +173,7 @@ namespace BunnyTrail
         {
             if (!A.Economy.Owns(c.Id))
             {
+                if (c.Price < 0) { A.UI.Toast("Reach tier 20 of the Golden Pass to unlock the " + c.Name + "!"); return; }
                 if (A.Economy.Coins < c.Price) { A.UI.Toast("You need " + (c.Price - A.Economy.Coins) + " more coins."); return; }
                 A.UI.Confirm("Buy " + c.Name + "?", "This costs " + c.Price + " coins.", "Buy", "Cancel", () =>
                 {

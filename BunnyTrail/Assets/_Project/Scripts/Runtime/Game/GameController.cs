@@ -347,8 +347,9 @@ namespace BunnyTrail
             if (worldNowComplete) coins += Economy.WorldCompleteBonus;
             if (coins > 0) A.Economy.AddCoins(coins);
             A.Ads.OnLevelCompleted();
+            A.Rewards.OnLevelCompleted(stars);
             Analytics.Log("level_complete", Entry.Id + " stars=" + stars + " moves=" + moves + " hints=" + HintsUsed);
-            var p = A.UI.Popup<VictoryPopup>(stars == 3 ? "Perfect!" : stars == 2 ? "Yummy!" : "Well Done!", new Vector2(900, 1080));
+            var p = A.UI.Popup<VictoryPopup>(stars == 3 ? "Perfect!" : stars == 2 ? "Yummy!" : "Well Done!", new Vector2(900, 1330));
             p.Setup(Entry, stars, moves, coins, prevStars == 0, worldNowComplete);
         }
 

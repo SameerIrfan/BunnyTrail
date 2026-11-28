@@ -10,6 +10,10 @@ namespace BunnyTrail
         public const string Undo = "rv_undo";
         public const string FreeCoins = "rv_free_coins";
         public const string DailyDouble = "rv_daily_double";
+        public const string Spin = "rv_spin";
+        public const string PassCarrots = "rv_pass_carrots";
+        public const string Chest = "rv_chest";
+        public const string Skip = "rv_skip";
         public const string Interstitial = "int_level_break";
         public static readonly string[] Rewarded = { Hint, VictoryBonus, Undo, FreeCoins, DailyDouble };
     }
@@ -39,6 +43,7 @@ namespace BunnyTrail
         public static bool ShouldShow(SaveData d, long nowUtc, float sessionSeconds)
         {
             if (d.removeAds) return false;
+            if (d.passGoldenSeason >= 0 && d.passGoldenSeason == d.passSeason) return false; // Golden Pass: no interstitials
             if (d.totalCompleted < MinTotalCompleted) return false;
             if (d.completedSinceInterstitial < EveryNLevels) return false;
             if (nowUtc - d.lastInterstitialUtc < MinSecondsBetween) return false;
@@ -92,6 +97,7 @@ namespace BunnyTrail
                 if (earned)
                 {
                     Analytics.Log("ad_rewarded_complete", placement);
+                    App.I?.Rewards?.OnRewardedVideo();
                     onReward?.Invoke();
                 }
                 else

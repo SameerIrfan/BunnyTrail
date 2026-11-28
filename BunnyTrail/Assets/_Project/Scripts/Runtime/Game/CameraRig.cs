@@ -13,7 +13,6 @@ namespace BunnyTrail
         readonly SpriteRenderer[] _clouds = new SpriteRenderer[3];
         Vector3 _basePos;
         float _shake, _shakeTime;
-        string _theme;
 
         // Fractions of screen height reserved for HUD (top) and controls (bottom).
         public float TopReserve = 0.15f;
@@ -44,11 +43,12 @@ namespace BunnyTrail
 
         public void SetTheme(string theme)
         {
-            _theme = theme;
             _bg.sprite = Res.Bg("bg_" + theme);
-            bool clouds = theme != "forest" && theme != "night";
+            bool illustratedMenu = theme == "menu" && _bg.sprite != null;
+            if (theme == "menu" && !illustratedMenu) _bg.sprite = Res.Bg("bg_meadow");
+            bool clouds = !illustratedMenu && theme != "forest" && theme != "night";
             foreach (var c in _clouds) c.gameObject.SetActive(clouds);
-            Cam.backgroundColor = theme == "forest" ? Palette.C(160, 200, 196) : theme == "night" ? Palette.C(40, 48, 90) : Palette.C(190, 226, 236);
+            Cam.backgroundColor = theme == "forest" ? Palette.C(160, 200, 196) : theme == "night" ? Palette.C(40, 48, 90) : Palette.C(242, 233, 197);
             FitBackground();
         }
 

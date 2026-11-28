@@ -28,7 +28,7 @@ Currently `com.papergarden.bunnytrail` with company "Paper Garden Games" (`Asset
 
 1. AdMob → Apps → **Add app** → Android → "listed on a store?" **No** → name "Bunny Trail".
 2. Create **2 ad units**:
-   - **Rewarded** — name `rv_main` (used for hints, extra undos, ×3 coins, free coins, daily double).
+   - **Rewarded** — name `rv_main` (used for hints, extra undos, ×3 coins, free coins, daily-calendar double, lucky-wheel spins, pass carrots, bonus chests and level skips).
    - **Interstitial** — name `int_level_break`.
 3. AdMob → Blocking controls → **Max ad content rating: G**.
 4. AdMob → **Privacy & messaging** → create and publish a **GDPR** message and a **US states** message (link your privacy policy URL from step 7).
@@ -76,6 +76,6 @@ Output: `Builds/Android/BunnyTrail-1.0.0-1.aab`. Increase `-versionCode` by 1 fo
 2. **App content**: privacy policy URL · Ads: **Yes** · App access: no login · Content rating questionnaire (no violence etc. → expected Everyone / PEGI 3) · Target audience **13+** (see WORKFLOW D3) · Data safety (use `store/data-safety.md`) · Advertising ID: **Yes**.
 3. **Store listing**: texts from `store/listing.md`; graphics from `store/` (icon 512, feature graphic 1024×500, screenshots).
 4. **Internal testing** → upload the .aab → install from Play on your phone.
-5. **Monetize → In-app products** (after the first upload): create `remove_ads` (non-consumable, $2.99), `coins_small` ($0.99), `coins_medium` ($2.99), `coins_large` ($5.99) — IDs must match exactly. Add license testers (Setup → License testing).
+5. **Monetize → In-app products** (after the first upload): create `remove_ads` (non-consumable, $2.99), `coins_small` ($0.99), `coins_medium` ($2.99), `coins_large` ($5.99) and `golden_pass` (consumable, $3.99 — unlocks the Golden track of the current 30-day Garden Pass season) — IDs must match exactly. Add license testers (Setup → License testing).
 6. **Closed testing** with ≥12 testers for 14 days → **Apply for production** → staged rollout.
 7. After launch: AdMob → App settings → link the app to its Play listing; check app-ads.txt is "Verified".

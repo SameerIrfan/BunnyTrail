@@ -10,6 +10,7 @@ namespace BunnyTrail
 
         public SaveService Save { get; private set; }
         public Economy Economy { get; private set; }
+        public Rewards Rewards { get; private set; }
         public Progress Progress { get; private set; }
         public AudioService Audio { get; private set; }
         public AdsManager Ads { get; private set; }
@@ -32,6 +33,7 @@ namespace BunnyTrail
             Save.Load();
             Haptics.Enabled = Save.Data.haptics;
             Economy = new Economy(Save);
+            Rewards = new Rewards(Save, Economy);
             Progress = new Progress(Save);
 
             var camGo = new GameObject("Camera");
@@ -87,7 +89,7 @@ namespace BunnyTrail
             {
                 Game.Hide();
                 Menu.Show(true);
-                Cam.SetTheme("meadow");
+                Cam.SetTheme("menu");
                 Cam.FitMenu();
                 Audio.PlayMusic("music_menu");
                 UI.Show<MainMenuScreen>();
@@ -136,7 +138,16 @@ namespace BunnyTrail
         }
 
         /// <summary>Natural break between levels: the only place interstitials may appear.</summary>
-        public void AfterLevelBreak(Action then) => Ads.MaybeShowInterstitial(then);
+        public void AfterLevelBreak(Action then)
+        {
+            if (Rewards.ChestReady)
+            {
+                var chest = UI.Popup<ChestPopup>("Bonus Chest!", new Vector2(880, 1000));
+                chest.OnClosed += () => Ads.MaybeShowInterstitial(then);
+                return;
+            }
+            Ads.MaybeShowInterstitial(then);
+        }
 
         void OnApplicationPause(bool paused)
         {

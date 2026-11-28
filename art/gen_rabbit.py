@@ -41,7 +41,8 @@ def body(c, cx, cy):
     pts = blob(cx, cy, 56, 50, wob=0.02)
     pts = [(x + (y - cy) * 0.10, y) for x, y in pts]
     c.piece(pts, FUR, lift=2)
-    c.ellipse(cx + 18, cy + 8, 26, 30, (255, 240, 232), wob=0.04)
+    c.ellipse(cx + 18, cy + 8, 27, 31, (255, 233, 210), wob=0.04)
+    c.arc(cx + 17, cy + 8, 24, 66, 126, (230, 201, 174), 1.6)
     c.stitch([(cx - 30, cy - 34), (cx - 46, cy - 6), (cx - 40, cy + 22)], FUR_D, w=2.2, dash=6, gap=5)
 
 
@@ -58,7 +59,7 @@ def head(c, cx, cy):
 
 
 def eye_open(c, cx, cy):
-    c.ellipse(cx, cy, 10, 13, INK, wob=0.02)
+    c.ellipse(cx, cy, 11, 14.5, INK, wob=0.02)
     c.circle(cx + 3, cy - 5, 4.2, WHITE)
     c.circle(cx - 3, cy + 5, 2, (200, 200, 220))
 
@@ -79,6 +80,8 @@ def ear(front):
         c.piece(outer, FUR if front else FUR_D, lift=2)
         inner = ear_shape(cx + 1, cy - 12, L - 26, 18, bend * 1.15)
         c.poly(inner, PINK if front else darker(PINK, 0.92))
+        if front:
+            c.line([(cx + 4, cy - 21), (cx + 8, cy - 38), (cx + 11, cy - 61)], lighter(PINK), 2.2)
     return fn
 
 
@@ -107,14 +110,14 @@ def flower_crown(c, cx, cy):
         for k in range(5):
             a = k * 2 * math.pi / 5
             c.circle(cx + dx + 8 * math.cos(a), y + 8 * math.sin(a), 7, col)
-        c.circle(cx + dx, y, 4.5, (250, 196, 70))
+        c.circle(cx + dx, y, 4.5, (248, 185, 68))
     for dx in (-30, 0, 28):
         c.ellipse(cx + dx, cy + 4, 9, 5, LEAF, wob=0.05, rot=0.4)
 
 
 def straw_hat(c, cx, cy):
-    c.piece(blob(cx, cy + 14, 66, 16, wob=0.03), (240, 204, 120), lift=2)
-    c.piece(rrect(cx - 34, cy - 30, cx + 34, cy + 14, 22, wob=0.6), (246, 214, 134), lift=2)
+    c.piece(blob(cx, cy + 14, 66, 16, wob=0.03), (224, 177, 94), lift=2)
+    c.piece(rrect(cx - 34, cy - 30, cx + 34, cy + 14, 22, wob=0.6), (249, 214, 140), lift=2)
     c.poly(rrect(cx - 34, cy, cx + 34, cy + 12, 4), UI_RED)
     c.stitch([(cx - 56, cy + 14), (cx + 56, cy + 14)], (200, 160, 90), w=2.2)
     for k in range(-2, 3):
@@ -146,14 +149,13 @@ def scarf(c, cx, cy):
 
 
 def carrot_pack(c, cx, cy):
-    body_ = [(cx - 26, cy - 34), (cx + 26, cy - 34), (cx + 6, cy + 46), (cx - 6, cy + 46)]
     c.piece(blob(cx, cy, 30, 44, wob=0.02), CARROT, lift=2)
     c.poly(blob(cx - 8, cy - 6, 10, 26, wob=0.03), lighter(CARROT, 0.3))
     for y in (-14, 6, 24):
         c.line([(cx - 14, cy + y), (cx + 12, cy + y - 3)], CARROT_D, 3)
     for ang in (-120, -90, -60):
         a = math.radians(ang)
-        c.piece(blob(cx + 22 * math.cos(a), cy - 50 + 22 * math.sin(a), 20, 9, rot=a), LEAF, lift=1.5)
+        c.piece(blob(cx + 12 * math.cos(a), cy - 37 + 10 * math.sin(a), 16, 7, rot=a), LEAF, lift=1.5)
     c.line([(cx + 26, cy - 24), (cx + 40, cy + 10)], WOOD_D, 5)
 
 

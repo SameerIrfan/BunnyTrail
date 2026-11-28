@@ -40,8 +40,16 @@ namespace BunnyTrail
         {
             UI = ui;
             Root = UIKit.Stretch("Popup_" + title, layer);
-            _dim = UIKit.Fill(Root, new Color(0.16f, 0.1f, 0.08f, 0.55f), true);
-            Panel = UIKit.Node("Panel", Root, UIKit.Center, size, new Vector2(0, -20));
+            var dimColor = Palette.Pine;
+            dimColor.a = 0.63f;
+            _dim = UIKit.Fill(Root, dimColor, true);
+            var safe = UIKit.Stretch("Safe popup area", Root);
+            safe.gameObject.AddComponent<SafeArea>();
+            var frame = UIKit.Node("Popup frame", safe, UIKit.Center, size, new Vector2(0, -20));
+            Canvas.ForceUpdateCanvases();
+            float fit = Mathf.Min(1f, (safe.rect.width - 90f) / size.x, (safe.rect.height - 145f) / size.y);
+            frame.localScale = Vector3.one * Mathf.Max(0.1f, fit);
+            Panel = UIKit.Node("Panel", frame, UIKit.Center, size, Vector2.zero);
             var bg = Panel.gameObject.AddComponent<Image>();
             bg.sprite = Res.UI("9s_70_panel");
             bg.type = Image.Type.Sliced;
@@ -51,7 +59,7 @@ namespace BunnyTrail
             {
                 var rib = UIKit.Img(Panel, Res.UI("9s_96_ribbon"), UIKit.Top, new Vector2(Mathf.Min(size.x + 60, 900), 170), new Vector2(0, 20));
                 rib.type = Image.Type.Sliced;
-                UIKit.Label(rib.transform, title, 64, Color.white, UIKit.Center, new Vector2(Mathf.Min(size.x - 160, 640), 110), new Vector2(0, 14), TextAnchor.MiddleCenter, true, new Color(0.55f, 0.2f, 0.3f, 0.8f), 3f);
+                UIKit.Label(rib.transform, title, 64, Color.white, UIKit.Center, new Vector2(Mathf.Min(size.x - 160, 640), 110), new Vector2(0, 14), TextAnchor.MiddleCenter, true, font: Res.FontTitle);
             }
             Build();
         }
@@ -66,8 +74,10 @@ namespace BunnyTrail
         public virtual void Show()
         {
             Root.gameObject.SetActive(true);
-            _dim.color = new Color(0.16f, 0.1f, 0.08f, 0f);
-            Tw.Fade(_dim, 0.55f, 0.2f);
+            var dimColor = Palette.Pine;
+            dimColor.a = 0f;
+            _dim.color = dimColor;
+            Tw.Fade(_dim, 0.63f, 0.2f);
             Panel.localScale = Vector3.one * 0.75f;
             Tw.Scale(Panel, Vector3.one, 0.35f, Ease.OutBack);
             App.I?.Audio.Play("sfx_pop", 0.7f);

@@ -14,22 +14,16 @@ namespace BunnyTrail
         {
             _stage = new GameObject("Stage").transform;
             _stage.SetParent(transform, false);
-            var mound = Res.NewSprite("Mound", Res.Board("9s_70_board_meadow"), _stage, -300);
-            mound.drawMode = SpriteDrawMode.Sliced;
-            mound.size = new Vector2(4.1f, 1.3f);
-            mound.transform.localPosition = new Vector3(0, -0.45f, 0);
-            for (int i = 0; i < 4; i++)
-            {
-                var t = Res.NewSprite("Tile", Res.Board("tile_meadow_" + i), _stage, -200, new Vector3(-1.5f + i, -0.42f, 0));
-                t.transform.localScale = new Vector3(1f, 0.85f, 1);
-            }
-            Res.NewSprite("Bush", Res.Board("deco_meadow_0"), _stage, 110, new Vector3(-1.55f, 0.08f, 0)).transform.localScale = Vector3.one * 0.75f;
+            var mound = Res.NewSprite("Mound", Res.Board("menu_mound"), _stage, -300);
+            mound.transform.localPosition = new Vector3(0, -0.52f, 0);
+
+
             Res.NewSprite("Carrot", Res.Board("carrot"), _stage, 112, new Vector3(1.45f, -0.25f, 0)).transform.localScale = Vector3.one * 0.8f;
 
             var rgo = new GameObject("MenuRabbit");
             rgo.transform.SetParent(_stage, false);
             _rabbit = rgo.AddComponent<RabbitView>();
-            _rabbit.Scale = 1f;
+            _rabbit.Scale = 1.37f;
             _rabbit.Build(App.I.Economy.EquippedSprites());
             _rabbit.SetOrder(120);
             _rabbit.transform.localPosition = new Vector3(0.1f, -0.55f, 0);
@@ -46,8 +40,8 @@ namespace BunnyTrail
 
         void Place()
         {
-            _stage.localPosition = _closet ? new Vector3(0, 2.6f, 0) : new Vector3(0, -2.0f, 0);
-            _stage.localScale = Vector3.one * (_closet ? 1.75f : 1.7f);
+            _stage.localPosition = _closet ? new Vector3(0, 1.55f, 0) : new Vector3(0, -1.85f, 0);
+            _stage.localScale = Vector3.one * (_closet ? 1.62f : 1.52f);
         }
 
         public void SetCloset(bool on)

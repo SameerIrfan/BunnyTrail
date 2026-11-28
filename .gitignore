@@ -37,3 +37,5 @@ Builds/
 *.jks
 keystore.properties
 *.log
+BunnyTrail/.utmp/
+imports/

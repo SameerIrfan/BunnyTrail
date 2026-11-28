@@ -2,6 +2,7 @@
 import math
 import os
 import sys
+from zlib import crc32
 
 from PIL import Image, ImageDraw
 
@@ -21,12 +22,12 @@ def out(im, name):
 # ================================================================ tiles
 
 def grass_tile(name, light, dark, flowers, variant, forest=False):
-    seed(hash(name) & 0xffff)
+    seed(crc32(name.encode()) + variant)
     c = Canvas(CELL, CELL)
     base = light if variant % 2 == 0 else dark
     c.poly([(0, 0), (CELL, 0), (CELL, CELL), (0, CELL)], base)
     # grass blades / moss specks
-    for _ in range(9 if not forest else 7):
+    for _ in range(6 if not forest else 5):
         x, y = rnd(18, CELL - 18), rnd(22, CELL - 14)
         col = darker(base, 0.86)
         if forest:
@@ -53,9 +54,11 @@ def board_base(name, color, stitch_col):
     S = 320
     c = Canvas(S, S)
     pts = rrect(14, 12, S - 14, S - 18, 60, wob=1.2)
+    c.poly(poly_offset(pts, 0, 3), darker(color, 0.77))
     c.poly(pts, color)
-    c.stitch(rrect(30, 28, S - 30, S - 34, 44), stitch_col, w=3.2, dash=11, gap=8, closed=True)
-    return c.finish(edge=6, shadow=True, shadow_off=(5, 9), shadow_blur=7, shadow_alpha=0.35)
+    c.line(rrect(25, 23, S - 25, S - 27, 50) + [(S - 75, 23)], lighter(color, 0.26), 3, caps=False)
+    c.stitch(rrect(35, 33, S - 35, S - 37, 40), stitch_col, w=2.4, dash=8, gap=11, closed=True)
+    return c.finish(edge=5, shadow=True, shadow_off=(4, 7), shadow_blur=6, shadow_alpha=0.31)
 
 
 def water_tile():
@@ -282,6 +285,7 @@ def log(length, vertical):
     c.ellipse(x1 - 30, C0, 36, 68, WOOD_L, lift=2, wob=0.02)
     c.ellipse(x1 - 30, C0, 23, 42, darker(WOOD_L, 0.92), wob=0.03)
     c.ellipse(x1 - 30, C0, 11, 20, WOOD_L, wob=0.03)
+    c.arc(x1 - 30, C0 - 3, 13, 235, 345, WOOD_D, 2.4)
     c.stitch([(x0 + 40, y0 + 22), (x1 - 80, y0 + 22)], CREAM, w=2.4)
     if vertical:
         c.im = c.im.rotate(90, expand=True)
@@ -321,7 +325,7 @@ def rock(carve=None, cracked=False):
         c.line([(C0 - 14, C0 - 6), (C0 + 20, C0 - 18), (C0 + 44, C0 - 4)], INK_SOFT, 3.2)
         c.line([(C0 - 22, C0 + 14), (C0 - 50, C0 + 22)], INK_SOFT, 2.8)
     if carve:
-        col_c = (236, 228, 214)
+        col_c = (255, 245, 208)
 
         def arrow(ax, ay, dx, dy):
             L = 30

@@ -57,11 +57,11 @@ namespace BunnyTrail
         }
 
         public static Text Label(Transform parent, string text, int size, Color color, Vector2 anchor, Vector2 rectSize, Vector2 pos,
-            TextAnchor align = TextAnchor.MiddleCenter, bool black = true, Color? outline = null, float outlineSize = 4f)
+            TextAnchor align = TextAnchor.MiddleCenter, bool black = true, Color? outline = null, float outlineSize = 4f, Font font = null)
         {
             var rt = Node("Label", parent, anchor, rectSize, pos);
             var t = rt.gameObject.AddComponent<Text>();
-            t.font = black ? Res.FontBlack : Res.FontBold;
+            t.font = font ? font : (black ? Res.FontBlack : Res.FontBold);
             t.fontSize = size;
             t.color = color;
             t.alignment = align;
@@ -85,6 +85,8 @@ namespace BunnyTrail
             return t;
         }
 
+        public static Color ControlInk(string color) => color == "green" ? Palette.Cream : Palette.Ink;
+
         public static Button Button(Transform parent, string color, string label, Vector2 anchor, Vector2 size, Vector2 pos, Action onClick,
             string icon = null, int fontSize = 64)
         {
@@ -95,19 +97,19 @@ namespace BunnyTrail
             btn.transition = Selectable.Transition.None;
             img.gameObject.AddComponent<PressFx>();
             btn.onClick.AddListener(() => { App.I?.Audio.Play("sfx_tap", 0.8f); onClick?.Invoke(); });
-            var textColor = color == "cream" ? Palette.Ink : Color.white;
-            Color? outline = color == "cream" ? (Color?)null : new Color(0, 0, 0, 0.22f);
+            var textColor = ControlInk(color);
             float iconW = 0;
             if (!string.IsNullOrEmpty(icon))
             {
                 iconW = size.y * 0.55f;
                 var ic = Img(img.transform, Res.UI(icon), Left, new Vector2(iconW, iconW), new Vector2(size.y * 0.42f + iconW * 0.3f, 4));
                 ic.preserveAspect = true;
+                if (icon.StartsWith("ic_", StringComparison.Ordinal)) ic.color = textColor;
             }
             if (!string.IsNullOrEmpty(label))
             {
                 var t = Label(img.transform, label, fontSize, textColor, Center, new Vector2(size.x - 40 - iconW * 1.2f, size.y * 0.8f),
-                    new Vector2(iconW * 0.55f, 6), TextAnchor.MiddleCenter, true, outline, 2.5f);
+                    new Vector2(iconW * 0.55f, 6), TextAnchor.MiddleCenter, true);
                 t.name = "Text";
             }
             return btn;
@@ -127,6 +129,7 @@ namespace BunnyTrail
                 var ic = Img(img.transform, Res.UI(icon), Center, new Vector2(size * iconScale, size * iconScale), new Vector2(0, size * 0.03f));
                 ic.name = "Icon";
                 ic.preserveAspect = true;
+                if (icon.StartsWith("ic_", StringComparison.Ordinal)) ic.color = ControlInk(color);
             }
             return btn;
         }
@@ -136,7 +139,7 @@ namespace BunnyTrail
         {
             var bg = Img(parent, Res.UI("round_" + (color == Palette.Pink ? "pink" : "purple")), TopRight, new Vector2(size, size), pos);
             bg.name = "Badge";
-            var t = Label(bg.transform, "0", (int)(size * 0.5f), Color.white, Center, new Vector2(size, size), new Vector2(0, 3));
+            var t = Label(bg.transform, "0", (int)(size * 0.5f), Palette.Ink, Center, new Vector2(size, size), new Vector2(0, 3));
             return t;
         }
 

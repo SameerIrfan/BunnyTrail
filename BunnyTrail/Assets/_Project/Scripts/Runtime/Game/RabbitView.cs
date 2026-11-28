@@ -78,6 +78,7 @@ namespace BunnyTrail
                     case "cos_flower_crown": off = RabbitLayout.CosFlowerCrown; order = 10; parent = _head; break;
                     case "cos_straw_hat": off = RabbitLayout.CosStrawHat; order = 10; parent = _head; break;
                     case "cos_acorn_cap": off = RabbitLayout.CosAcornCap; order = 10; parent = _head; break;
+                    case "cos_gold_crown": off = RabbitLayout.CosFlowerCrown + new Vector2(0, 14f) / RabbitLayout.PPU; order = 10; parent = _head; break;
                     case "cos_bow_tie": off = RabbitLayout.CosBowTie; order = 6; parent = _body; break;
                     case "cos_scarf": off = RabbitLayout.CosScarf; order = 6; parent = _body; break;
                     case "cos_carrot_pack": off = RabbitLayout.CosCarrotPack; order = 4; parent = _body; break;

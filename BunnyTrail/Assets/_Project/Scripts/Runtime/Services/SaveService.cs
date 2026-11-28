@@ -40,6 +40,26 @@ namespace BunnyTrail
         public long firstLaunchUtc;
         public int sessions;
 
+        // daily sign-in calendar
+        public int calendarIndex;
+        public long calendarLastDay = -1;
+        // lucky wheel
+        public long wheelDay = -1;
+        public bool wheelFreeUsed;
+        public int wheelAdSpins;
+        public int spinTokens;
+        // Garden Pass (30-day seasons)
+        public int passSeason = -1;
+        public int passCarrots;
+        public List<int> passClaimedFree = new List<int>();
+        public List<int> passClaimedGolden = new List<int>();
+        public int passGoldenSeason = -1;
+        public long carrotVideoDay = -1;
+        public int carrotVideos;
+        // bonus chest & skips
+        public int chestProgress;
+        public List<string> skipped = new List<string>();
+
         [NonSerialized] Dictionary<string, LevelRecord> _index;
 
         public LevelRecord Record(string id, bool create = false)
@@ -112,6 +132,9 @@ namespace BunnyTrail
             if (d.owned == null) d.owned = new List<string>();
             if (d.equipped == null) d.equipped = new List<string>();
             if (d.tutorials == null) d.tutorials = new List<string>();
+            if (d.passClaimedFree == null) d.passClaimedFree = new List<int>();
+            if (d.passClaimedGolden == null) d.passClaimedGolden = new List<int>();
+            if (d.skipped == null) d.skipped = new List<string>();
             if (d.coins < 0) d.coins = 0;
             if (d.hints < 0) d.hints = 0;
             d.version = SaveData.CurrentVersion;
